@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Melarosa centro estetico</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--pink:#f6bcc5;--deep:#ee98a6;--pale:#fdeaec;--wine:#4b0f2c;--red:#c9202b;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--pink);color:var(--wine);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance;font-optical-sizing:none;font-variation-settings:"opsz" 20}
+h1{font-size:clamp(38px,5.4vw,60px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:27px}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:99px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#a91620}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:var(--wine);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+.note p{margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--pink);padding:10px max(5vw,18px)}
+header .in{display:flex;align-items:center;gap:26px}
+.logo{font:600 27px/1 "Bodoni Moda",Didot,serif;font-optical-sizing:none;font-variation-settings:"opsz" 14;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:500;padding:11px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header .btn{min-height:44px;padding:8px 20px;font-size:16px}
+@media(max-width:760px){nav{display:none}}
+.hero{padding:0 max(5vw,18px);overflow:clip}.hero .txt{position:relative;z-index:1}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:4vw;align-items:center}
+.hero .txt{display:grid;gap:22px;justify-items:start;padding-block:30px 130px}
+.hero .txt p{font-size:19px}
+.hero svg{display:block;width:100%;height:auto;align-self:end;overflow:visible}
+@media(max-width:680px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .txt{padding-block:26px 8px;gap:18px}.hero svg{max-height:400px}}
+</style>
+<div class="note"><p>Sito di esempio: centro, indirizzo e prezzi sono inventati.</p></div>
+<header><div class="in">
+  <a class="logo" href="#inizio">Melarosa</a>
+  <nav aria-label="Menu"><a href="#listino">Listino</a><a href="#colori">Colori</a><a href="#buono">Buono regalo</a><a href="#orari">Orari</a></nav>
+  <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Melarosa!%20Vorrei%20prenotare%20un%20appuntamento.">Prenota</a>
+</div></header>
+
+<section class="hero" id="inizio"><div class="in">
+  <div class="txt">
+    <h1>Viso, mani e corpo, su appuntamento</h1>
+    <p>Scegli il trattamento, scrivici su WhatsApp e troviamo insieme l'orario giusto per te.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Melarosa!%20Vorrei%20prenotare%20un%20appuntamento.">Prenota su WhatsApp</a>
+    <p style="font-size:16px">Aperto dal martedì al sabato</p>
+  </div>
+  <svg viewBox="0 0 600 600" role="img" aria-label="Boccette di smalto, un vasetto di crema e una peonia su un ripiano">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbd9d3"/><stop offset="1" stop-color="#ee98a6"/></linearGradient>
+      <linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#7a2a4c"/><stop offset=".35" stop-color="#4b0f2c"/><stop offset="1" stop-color="#2e0719"/></linearGradient>
+      <clipPath id="body"><rect x="9" y="165" width="132" height="120" rx="24"/></clipPath>
+      <symbol id="bot" viewBox="0 0 150 294" overflow="visible">
+        <path d="M52 4Q75-4 98 4L107 152H43Z" fill="url(#cap)"/><path d="M58 10L52 146" stroke="#c98aa3" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+        <rect x="42" y="150" width="66" height="14" rx="4" fill="#f9e3dc"/>
+        <rect y="158" width="150" height="136" rx="31" fill="#fff" opacity=".55"/>
+        <g clip-path="url(#body)"><rect x="9" y="165" width="132" height="120" style="fill:var(--c)"/><path d="M104 160H150V290H78Q112 240 104 160Z" fill="#2e0719" opacity=".2"/><path d="M9 176Q75 192 141 176V165H9Z" fill="#fff" opacity=".28"/></g>
+        <rect x="23" y="190" width="11" height="70" rx="5.5" fill="#fff" opacity=".75"/><circle cx="28.500" cy="272" r="4" fill="#fff" opacity=".7"/>
+      </symbol>
+      <path id="pet" d="M0 0C-50-26-48-96-16-104Q0-94 16-104C48-96 50-26 0 0Z"/>
+      <path id="leaf" d="M0 0C30-34 90-36 124 0C90 26 34 30 0 0Z"/>
+      <clipPath id="arch"><path d="M60 600V270C60 130 165 24 300 24S540 130 540 270V600Z"/></clipPath>
+    </defs>
+    <g clip-path="url(#arch)">
+      <rect width="600" height="600" fill="url(#sky)"/>
+      <circle cx="205" cy="190" r="96" fill="#fff" opacity=".42"/>
+      <path d="M60 330Q180 250 320 320T560 270V600H60Z" fill="#e57f91" opacity=".45"/>
+    </g>
+    <rect x="-2400" y="506" width="5400" height="96" fill="#4b0f2c"/><rect x="-2400" y="506" width="5400" height="10" fill="#7a2a4c"/>
+    <g fill="#2e0719" opacity=".45"><path d="M110 518H252L330 552H176Z"/><path d="M262 518H392L470 552H330Z"/><path d="M430 518H590L600 548H500Z"/></g>
+    <use href="#bot" x="92" y="196" width="162" height="318" style="--c:#c9202b"/>
+    <use href="#bot" x="222" y="270" width="124" height="243" style="--c:#f2a08e"/>
+    <g transform="translate(330 402)">
+      <rect x="10" y="42" width="206" height="70" rx="22" fill="#fff"/><path d="M168 42H216V90Q216 112 194 112H140Q172 88 168 42Z" fill="#f0c4ca"/>
+      <rect width="226" height="46" rx="11" fill="#f9e3dc"/><path d="M176 0H215Q226 0 226 11V35Q226 46 215 46H164Q180 26 176 0Z" fill="#e3aeb0"/><rect x="14" y="9" width="96" height="7" rx="3.500" fill="#fff"/>
+      <text x="100" y="87" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-size="27" font-weight="600" fill="#4b0f2c">Melarosa</text>
+    </g>
+    <g transform="translate(448 300)">
+      <g fill="#5b7a4a"><use href="#leaf" transform="translate(34 60) rotate(38)"/><use href="#leaf" transform="translate(-40 62) rotate(150) scale(.9)" fill="#466239"/></g>
+      <g fill="#d64a63"><use href="#pet"/><use href="#pet" transform="rotate(45)"/><use href="#pet" transform="rotate(90)" fill="#c23a55"/><use href="#pet" transform="rotate(135)" fill="#b02f4a"/><use href="#pet" transform="rotate(180)" fill="#b02f4a"/><use href="#pet" transform="rotate(225)" fill="#c23a55"/><use href="#pet" transform="rotate(270)"/><use href="#pet" transform="rotate(315)" fill="#e2627a"/></g>
+      <g fill="#ee8799" transform="scale(.76) rotate(22)"><use href="#pet"/><use href="#pet" transform="rotate(51)"/><use href="#pet" transform="rotate(103)" fill="#e2708a"/><use href="#pet" transform="rotate(154)" fill="#d9607c"/><use href="#pet" transform="rotate(206)" fill="#e2708a"/><use href="#pet" transform="rotate(257)"/><use href="#pet" transform="rotate(309)" fill="#f7a5b2"/></g>
+      <g fill="#fbd0d5" transform="scale(.48)"><use href="#pet"/><use href="#pet" transform="rotate(60)"/><use href="#pet" transform="rotate(120)" fill="#f4b3bd"/><use href="#pet" transform="rotate(180)" fill="#f4b3bd"/><use href="#pet" transform="rotate(240)"/><use href="#pet" transform="rotate(300)" fill="#fff"/></g>
+      <circle r="13" fill="#f3b04a"/><g fill="#d98a25"><circle cx="-4" cy="3" r="3"/><circle cx="5" cy="-3" r="3"/><circle cx="5" cy="6" r="3"/></g>
+    </g>
+  </svg>
+</div></section>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tiles a{display:grid;grid-template-rows:auto 1fr;gap:4px;padding:30px 22px 0 max(22px,2vw);text-decoration:none;overflow:clip}
+.tiles h2{font-size:clamp(25px,2.5vw,34px)}.tiles span{font-size:16px}
+.tiles svg{display:block;width:100%;max-width:300px;height:auto;margin:14px auto 0;align-self:end;overflow:visible}.tiles a:hover h2{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+@media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="tiles" aria-label="Trattamenti">
+  <a href="#viso" style="background:#fbd9d3"><div><h2>Viso</h2><span>da 10 €</span></div>
+    <svg viewBox="0 0 260 220" aria-hidden="true"><path d="M-400 200H700V222H-400Z" fill="#ee98a6"/><path d="M112 150H138L144 192H106Z" fill="#c78a3c"/><ellipse cx="125" cy="198" rx="56" ry="12" fill="#d9a04e"/><circle cx="125" cy="84" r="78" fill="#d9a04e"/><circle cx="125" cy="84" r="66" fill="#fff"/><path d="M125 18A66 66 0 0 1 125 150Q176 84 125 18Z" fill="#f6d3d6"/><path d="M84 96L128 40M98 112L122 82" stroke="#f6bcc5" stroke-width="8" stroke-linecap="round"/><rect x="196" y="128" width="44" height="72" rx="10" fill="#c9202b"/><path d="M222 128H230Q240 128 240 138V190Q240 200 230 200H214Q230 166 222 128Z" fill="#961520"/><rect x="207" y="104" width="22" height="26" fill="#f9e3dc"/><path d="M208 104V84Q218 66 228 84V104Z" fill="#4b0f2c"/></svg></a>
+  <a href="#mani" style="background:#c9202b;color:#fff"><div><h2>Mani e piedi</h2><span>da 20 €</span></div>
+    <svg viewBox="0 0 260 220" aria-hidden="true"><path d="M-400 200H700V222H-400Z" fill="#8f121b"/><use href="#bot" x="22" y="20" width="93" height="183" style="--c:#f6bcc5"/><use href="#bot" x="100" y="54" width="76" height="149" style="--c:#4b0f2c"/><use href="#bot" x="172" y="84" width="60" height="118" style="--c:#f2a08e"/></svg></a>
+  <a href="#epilazione" style="background:#f7d9a8"><div><h2>Epilazione</h2><span>da 5 €</span></div>
+    <svg viewBox="0 0 260 220" aria-hidden="true"><path d="M-400 200H700V222H-400Z" fill="#dfa04a"/><path d="M168 92L216 6Q226-6 234 4Q240 12 234 22L184 104Z" fill="#a8672f"/><path d="M40 90H210V166Q210 200 176 200H74Q40 200 40 166Z" fill="#fff"/><path d="M160 90H210V166Q210 200 176 200H130Q172 156 160 90Z" fill="#f0dcc0"/><ellipse cx="125" cy="90" rx="85" ry="21" fill="#4b0f2c"/><ellipse cx="125" cy="93" rx="72" ry="15" fill="#e08a1e"/><path d="M66 90Q100 80 142 82" stroke="#f9cf7c" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M64 104Q62 146 78 148T92 107Z" fill="#e08a1e"/><path d="M72 112V136" stroke="#f9cf7c" stroke-width="5" stroke-linecap="round"/></svg></a>
+  <a href="#corpo" style="background:#7a2a4c;color:#fff"><div><h2>Corpo</h2><span>da 25 €</span></div>
+    <svg viewBox="0 0 260 220" aria-hidden="true"><path d="M-400 200H700V222H-400Z" fill="#4b0f2c"/><g><rect x="18" y="146" width="164" height="54" rx="24" fill="#fff"/><path d="M130 146H158Q182 146 182 173T158 200H112Q142 176 130 146Z" fill="#eec3cb"/><rect x="30" y="96" width="142" height="52" rx="24" fill="#f6bcc5"/><path d="M122 96H148Q172 96 172 122T148 148H106Q134 124 122 96Z" fill="#dd8fa0"/><g fill="none" stroke-width="5" stroke-linecap="round"><path d="M44 173A16 16 0 1 1 60 188" stroke="#eec3cb"/><path d="M54 122A15 15 0 1 1 69 136" stroke="#dd8fa0"/></g></g><g transform="translate(102 78) scale(.5)"><g fill="#fff"><use href="#pet" transform="rotate(-60)"/><use href="#pet" transform="rotate(-20)"/><use href="#pet" transform="rotate(20)" fill="#fdeaec"/><use href="#pet" transform="rotate(60)" fill="#f7cfd5"/><use href="#pet" transform="rotate(100)" fill="#f7cfd5"/><use href="#pet" transform="rotate(-100)"/></g><circle r="15" fill="#f3b04a"/></g><rect x="200" y="140" width="46" height="60" rx="8" fill="#f7d9a8"/><path d="M228 140H238Q246 140 246 148V192Q246 200 238 200H220Q236 170 228 140Z" fill="#dfa04a"/><path d="M223 140V128" stroke="#2e0719" stroke-width="3"/><path d="M223 90Q242 114 223 130Q204 114 223 90Z" fill="#ffb84a"/><path d="M223 108Q232 118 223 127Q214 118 223 108Z" fill="#fff3cf"/></svg></a>
+</section>
+
+<style>
+.list{background:var(--white)}
+.list .top{display:grid;gap:12px;margin-bottom:clamp(28px,4vw,48px)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(32px,6vw,84px)}
+.cols h3{padding-bottom:12px;border-bottom:2px solid var(--wine)}
+.cols a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;align-items:center;padding:13px 0;min-height:64px;text-decoration:none;border-bottom:1px solid #f0cdd3}
+.cols a:hover{background:var(--pale)}
+.cols b{font-weight:600;font-size:18px;line-height:1.3}.cols small{grid-column:1;font-size:15px;color:#7a3a55}
+.cols span{grid-area:1/2/3/3;font:600 25px/1 "Bodoni Moda",Didot,serif;color:var(--red);white-space:nowrap;font-optical-sizing:none;font-variation-settings:"opsz" 14}
+@media(max-width:680px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band list" id="listino"><div class="in">
+  <div class="top"><h2>Listino trattamenti</h2><p>Tocca un trattamento: si apre WhatsApp con il messaggio già scritto.</p></div>
+  <div class="cols" id="cols"></div>
+</div></section>
+
+<style>
+.shade{background:color-mix(in srgb,var(--n) 26%,#fff);transition:background .4s;padding-bottom:0}
+.shade .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.shade .txt{display:grid;gap:20px;justify-items:start;padding-bottom:clamp(20px,5vw,80px)}
+.shade svg{display:block;width:100%;height:auto;align-self:end}.shade .n{fill:var(--n);transition:fill .4s}
+#sw{display:grid;grid-template-columns:repeat(4,58px);gap:14px}
+#sw button{width:58px;height:58px;border-radius:50%;border:4px solid #fff;padding:0;cursor:pointer;box-shadow:0 0 0 1px #4b0f2c55}
+#sw button[aria-pressed=true]{box-shadow:0 0 0 4px var(--wine)}
+#nome{font:600 30px/1.1 "Bodoni Moda",Didot,serif;font-optical-sizing:none;font-variation-settings:"opsz" 16}
+@media(max-width:680px){.shade .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band shade" id="colori" style="--n:#c9202b"><div class="in">
+  <div class="txt"><h2>Prova il tuo smalto</h2><p>Tocca un colore e guardalo sulle unghie. Se ti piace, te lo teniamo pronto.</p>
+    <div id="sw" role="group" aria-label="Colori smalto"></div>
+    <div id="nome" aria-live="polite">Rosso ciliegia</div>
+    <a class="btn" id="scelto" target="_blank" rel="noopener" href="https://wa.me/">Prenota con questo colore</a></div>
+  <svg viewBox="0 0 640 500" role="img" aria-label="Unghie con lo smalto scelto e la sua boccetta"><g><rect x="70" y="170" width="82" height="700" rx="41.0" fill="#e9b294"/><path d="M127.4 178Q152 190 152 211.0V700H120.84Q140.51999999999998 370 127.4 178Z" fill="#cf8d6f"/><path d="M86.4 336Q111.0 348 135.60000000000002 336M89.68 352Q111.0 363 132.32 352" stroke="#b97456" stroke-width="3" fill="none" stroke-linecap="round"/><path class="n" d="M82.3 244C79.84 199.6 94.6 136 111.0 136S142.16 199.6 139.7 244Q111.0 270 82.3 244Z"/><path d="M95.42 236Q93.78 195.9 102.8 168" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".7"/></g><g><rect x="158" y="98" width="88" height="700" rx="44.0" fill="#e9b294"/><path d="M219.6 106Q246 118 246 142.0V700H212.56Q233.68 298 219.6 106Z" fill="#cf8d6f"/><path d="M175.6 272Q202.0 284 228.4 272M179.12 288Q202.0 299 224.88 288" stroke="#b97456" stroke-width="3" fill="none" stroke-linecap="round"/><path class="n" d="M171.2 180C168.56 130.8 184.4 64 202.0 64S235.44 130.8 232.8 180Q202.0 206 171.2 180Z"/><path d="M185.28 172Q183.52 126.7 193.2 96" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".7"/></g><g><rect x="252" y="70" width="90" height="700" rx="45.0" fill="#e9b294"/><path d="M315.0 78Q342 90 342 115.0V700H307.8Q329.4 270 315.0 78Z" fill="#cf8d6f"/><path d="M270.0 246Q297.0 258 324.0 246M273.6 262Q297.0 273 320.4 262" stroke="#b97456" stroke-width="3" fill="none" stroke-linecap="round"/><path class="n" d="M265.5 154C262.8 103.6 279.0 36 297.0 36S331.2 103.6 328.5 154Q297.0 180 265.5 154Z"/><path d="M279.9 146Q278.1 99.4 288.0 68" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".7"/></g><g><rect x="348" y="122" width="84" height="700" rx="42.0" fill="#e9b294"/><path d="M406.8 130Q432 142 432 164.0V700H400.08Q420.24 322 406.8 130Z" fill="#cf8d6f"/><path d="M364.8 292Q390.0 304 415.2 292M368.16 308Q390.0 319 411.84000000000003 308" stroke="#b97456" stroke-width="3" fill="none" stroke-linecap="round"/><path class="n" d="M360.6 200C358.08 153.2 373.2 88 390.0 88S421.92 153.2 419.4 200Q390.0 226 360.6 200Z"/><path d="M374.04 192Q372.36 149.3 381.6 120" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".7"/></g><use href="#bot" x="462" y="150" width="172" height="337" style="--c:var(--n)"/></svg>
+</div></section>
+
+<style>
+.gift{background:var(--wine);color:#fff}
+.gift .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(30px,5vw,72px);align-items:center}
+.gift .txt{display:grid;gap:20px;justify-items:start}
+.gift svg{display:block;width:100%;height:auto}
+.gift :focus-visible{outline-color:#fff}
+@media(max-width:680px){.gift .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band gift" id="buono"><div class="in">
+  <div class="txt">
+    <h2>Regala un trattamento</h2>
+    <p>Scegli un trattamento o un importo. Prepariamo il buono con il nome di chi lo riceve: lo ritiri stampato o te lo mandiamo su WhatsApp.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Melarosa!%20Vorrei%20un%20buono%20regalo.">Chiedi un buono regalo</a>
+  </div>
+  <svg viewBox="0 0 600 340" role="img" aria-label="Buono regalo rosa con nastro rosso e peonia">
+    <rect x="34" y="42" width="546" height="282" rx="14" fill="#2e0719"/>
+    <g transform="rotate(-2 300 170)"><rect x="20" y="24" width="546" height="282" rx="14" fill="#f6bcc5"/>
+      <rect x="438" y="24" width="38" height="282" fill="#c9202b"/><rect x="438" y="24" width="9" height="282" fill="#e2545c"/>
+      <text x="54" y="104" font-family="Bodoni Moda,Didot,serif" font-size="44" font-weight="600" fill="#4b0f2c">Buono regalo</text>
+      <g font-family="Figtree,sans-serif" font-size="19" fill="#4b0f2c"><text x="54" y="166">Per</text><text x="54" y="214">Da</text><text x="54" y="262">Vale</text></g>
+      <path d="M104 170H342M104 218H342M104 266H342" stroke="#4b0f2c" stroke-width="1.500"/>
+      <g transform="translate(457 178) scale(.86)"><g fill="#d64a63"><use href="#pet"/><use href="#pet" transform="rotate(45)"/><use href="#pet" transform="rotate(90)"/><use href="#pet" transform="rotate(135)" fill="#b02f4a"/><use href="#pet" transform="rotate(180)" fill="#b02f4a"/><use href="#pet" transform="rotate(225)"/><use href="#pet" transform="rotate(270)"/><use href="#pet" transform="rotate(315)" fill="#e2627a"/></g><g fill="#fbd0d5" transform="scale(.62) rotate(22)"><use href="#pet"/><use href="#pet" transform="rotate(60)"/><use href="#pet" transform="rotate(120)" fill="#f4b3bd"/><use href="#pet" transform="rotate(180)" fill="#f4b3bd"/><use href="#pet" transform="rotate(240)"/><use href="#pet" transform="rotate(300)"/></g><circle r="14" fill="#f3b04a"/></g>
+    </g>
+  </svg>
+</div></section>
+
+<style>
+.info .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,84px)}
+.info h2{margin-bottom:22px}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--wine)}dt{font-weight:600}dd{margin:0;text-align:right}
+.where{display:grid;gap:14px;align-content:start;justify-items:start}.where h2{margin-bottom:8px}.where p{font-size:19px}
+footer{background:var(--wine);color:#fff;padding:30px max(5vw,18px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:baseline}footer p{font-size:15px}
+@media(max-width:680px){.info .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band info" id="orari"><div class="in">
+  <div><h2>Orari</h2><dl>
+    <div><dt>Martedì – venerdì</dt><dd>9:00 – 19:00</dd></div>
+    <div><dt>Sabato</dt><dd>9:00 – 17:00</dd></div>
+    <div><dt>Domenica e lunedì</dt><dd>Chiuso</dd></div>
+  </dl></div>
+  <div class="where"><h2>Dove siamo</h2>
+    <p>Via dei Tigli 12, piano terra<br>Parcheggio libero davanti all'ingresso</p>
+    <p>Se non puoi venire, avvisaci il giorno prima: spostiamo l'appuntamento.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Melarosa!%20Vorrei%20un'informazione.">Scrivici su WhatsApp</a></div>
+</div></section>
+<footer><div class="in"><span class="logo">Melarosa</span><p>Esempio di sito preparato da Gabriele</p></div></footer>
+
+<script>
+{
+const L=[
+["Viso",[["Pulizia viso","60 minuti",50],["Trattamento idratante","45 minuti",45],["Laminazione ciglia","60 minuti",45],["Sopracciglia","15 minuti",10]]],
+["Mani e piedi",[["Manicure","30 minuti",20],["Semipermanente mani","60 minuti",30],["Ricostruzione in gel","2 ore",55],["Pedicure","45 minuti",30]]],
+["Epilazione",[["Baffetto","10 minuti",5],["Ascelle","15 minuti",10],["Mezza gamba","30 minuti",18],["Gamba intera e inguine","60 minuti",35]]],
+["Corpo",[["Massaggio rilassante","50 minuti",50],["Massaggio schiena","25 minuti",30],["Scrub corpo","40 minuti",40],["Pressoterapia","30 minuti",25]]]];
+document.getElementById('cols').innerHTML=L.map(([t,r])=>`<div id="${t.split(" ")[0].toLowerCase()}"><h3>${t}</h3>${r.map(([n,d,p])=>`<a target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(`Ciao Melarosa! Vorrei prenotare: ${n} (${p} €). Quando avete posto?`)}"><b>${n}</b><small>${d}</small><span>${p} €</span></a>`).join('')}</div>`).join('');
+const C=[["Rosso ciliegia","#c9202b"],["Rosa confetto","#ee86a0"],["Pesca","#f2997f"],["Nudo","#cf9c88"],["Prugna","#5c1a45"],["Lavanda","#a58ad0"],["Blu notte","#25356e"],["Verde salvia","#7d9a7b"]];
+const $=i=>document.getElementById(i),sec=$('colori');
+$('sw').innerHTML=C.map(([n,c],i)=>`<button type="button" data-i="${i}" aria-label="${n}" style="background:${c}"></button>`).join('');
+const pick=i=>{const [n,c]=C[i];sec.style.setProperty('--n',c);$('nome').textContent=n;$('scelto').href='https://wa.me/?text='+encodeURIComponent(`Ciao Melarosa! Vorrei prenotare un semipermanente color ${n.toLowerCase()}. Quando avete posto?`);for(const b of $('sw').children)b.setAttribute('aria-pressed',b.dataset.i==i)};
+$('sw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});pick(0);
+}
+</script>
+</body>
+</html>
