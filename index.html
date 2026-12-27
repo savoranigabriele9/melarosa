@@ -31,6 +31,14 @@ p{margin:0;max-width:62ch}a{color:inherit}
 :focus-visible{outline:3px solid var(--wine);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>
+#menu{display:none;align-items:center;gap:9px;min-height:46px;padding:8px 12px;border:1.500px solid currentColor;border-radius:99px;background:transparent;color:inherit;font-family:inherit;font-size:16px;font-weight:600;line-height:1;margin:0;cursor:pointer;white-space:nowrap}
+#menu i{position:relative;width:20px;height:14px;flex:none}#menu i::before,#menu i::after{content:"";position:absolute;left:0;right:0;height:2px;background:currentColor;transition:transform .2s,top .2s}#menu i::before{top:2px}#menu i::after{top:10px}
+#menu[aria-expanded=true] i::before{top:6px;transform:rotate(45deg)}#menu[aria-expanded=true] i::after{top:6px;transform:rotate(-45deg)}
+@media(max-width:760px){body header .in{gap:9px}body header .btn{padding-inline:15px}#menu{display:inline-flex}
+nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--pink);border-bottom:1px solid color-mix(in srgb,currentColor 30%,transparent);box-shadow:0 18px 26px #0000002b;padding:2px max(5vw,18px) 16px;max-height:calc(100vh - 80px);overflow:auto}nav.aperto{display:grid;gap:0}
+header nav a,header nav a:not(.logo){padding:15px 0;font-size:19px;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}header nav a:last-child{border:0}}
+</style>
 </head>
 <body>
 
@@ -53,9 +61,9 @@ header .btn{min-height:44px;padding:8px 20px;font-size:16px}
 <div class="note"><p>Sito di esempio: centro, indirizzo e prezzi sono inventati.</p></div>
 <header><div class="in">
   <a class="logo" href="#inizio">Melarosa</a>
-  <nav aria-label="Menu"><a href="#listino">Listino</a><a href="#colori">Colori</a><a href="#buono">Buono regalo</a><a href="#orari">Orari</a></nav>
+  <nav id="voci-menu" aria-label="Menu"><a href="#listino">Listino</a><a href="#colori">Colori</a><a href="#buono">Buono regalo</a><a href="#orari">Orari</a></nav>
   <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Melarosa!%20Vorrei%20prenotare%20un%20appuntamento.">Prenota</a>
-</div></header>
+<button type="button" id="menu" aria-expanded="false" aria-controls="voci-menu"><i aria-hidden="true"></i>Menu</button></div></header>
 
 <section class="hero" id="inizio"><div class="in">
   <div class="txt">
@@ -217,6 +225,13 @@ const $=i=>document.getElementById(i),sec=$('colori');
 $('sw').innerHTML=C.map(([n,c],i)=>`<button type="button" data-i="${i}" aria-label="${n}" style="background:${c}"></button>`).join('');
 const pick=i=>{const [n,c]=C[i];sec.style.setProperty('--n',c);$('nome').textContent=n;$('scelto').href='https://wa.me/?text='+encodeURIComponent(`Ciao Melarosa! Vorrei prenotare un semipermanente color ${n.toLowerCase()}. Quando avete posto?`);for(const b of $('sw').children)b.setAttribute('aria-pressed',b.dataset.i==i)};
 $('sw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});pick(0);
+}
+</script>
+<script>
+{
+const m=document.getElementById('menu'),n=document.getElementById('voci-menu'),apri=a=>{n.classList.toggle('aperto',a);m.setAttribute('aria-expanded',a)},aperto=()=>n.classList.contains('aperto');
+m.addEventListener('click',()=>apri(!aperto()));n.addEventListener('click',e=>{if(e.target.closest('a'))apri(false)});
+document.addEventListener('click',e=>{if(aperto()&&!e.target.closest('header'))apri(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&aperto()){apri(false);m.focus()}});
 }
 </script>
 </body>
