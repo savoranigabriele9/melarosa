@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Ricciolo parrucchiere e barbiere</title>
+<meta name="description" content="Esempio di sito per parrucchieri e barbieri: prova taglio e colore, listino, buono regalo e prenotazione su WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Ricciolo, sito di esempio per parrucchieri e barbieri">
+<meta property="og:description" content="Esempio di sito per parrucchieri e barbieri: prova taglio e colore, listino, buono regalo e prenotazione su WhatsApp.">
+<meta property="og:url" content="https://savoranigabriele9.github.io/melarosa/salone/">
+<meta property="og:image" content="https://savoranigabriele9.github.io/melarosa/salone/anteprima.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2374c0f7'/%3E%3Crect x='20' y='12' width='24' height='40' fill='%23fff'/%3E%3Cpath d='M20 24L44 12V22L20 34zM20 46L44 34V44L28 52H20z' fill='%23d42a20'/%3E%3Cpath d='M20 35L44 23V33L20 45z' fill='%231f5fc4'/%3E%3Crect x='16' y='6' width='32' height='8' rx='3' fill='%2317152b'/%3E%3Crect x='16' y='50' width='32' height='8' rx='3' fill='%2317152b'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Outfit:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--sky:#74c0f7;--ink:#17152b;--red:#d42a20;--white:#fff;--mist:#e3f3ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Shrikhand,"Cooper Black",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,58px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:28px}
+p{margin:0;max-width:60ch}a{color:inherit}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:12px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;text-align:center}
+.btn:hover{background:#ad1d15}
+.pole{height:22px;background:repeating-linear-gradient(115deg,var(--red) 0 30px,#fff 30px 60px,#1f5fc4 60px 90px,#fff 90px 120px)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:8px 16px}.note p{margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--sky);padding:10px max(5vw,18px)}
+header .in{display:flex;align-items:center;gap:26px}
+.logo{font:400 29px/1 Shrikhand,"Cooper Black",serif;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:500;padding:11px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+header .btn{min-height:44px;padding:8px 20px;font-size:16px}
+@media(max-width:800px){nav{display:none}}
+.hero{padding:0 max(5vw,18px);overflow:clip}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3vw;align-items:center}
+.hero .txt{display:grid;gap:20px;justify-items:start;padding-block:36px 48px}
+.hero .txt>p{font-size:19px}
+.pick{display:grid;gap:10px;width:100%}.pick b{font-weight:600}
+#tagli{display:flex;flex-wrap:wrap;gap:8px}
+#tagli button{min-height:46px;padding:8px 16px;border:2px solid var(--ink);border-radius:12px;background:transparent;color:var(--ink);font:500 16px Outfit,sans-serif;cursor:pointer}
+#tagli button[aria-pressed=true]{background:var(--ink);color:#fff}
+#tinte{display:flex;flex-wrap:wrap;gap:11px}
+#tinte button{width:46px;height:46px;border-radius:50%;border:4px solid #fff;padding:0;cursor:pointer}
+#tinte button[aria-pressed=true]{box-shadow:0 0 0 4px var(--ink)}
+.face{align-self:end}.face svg{display:block;width:100%;max-width:600px;margin:auto;height:auto}
+.hr{transition:fill .35s}
+@media(max-width:720px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .txt{padding-block:24px 10px}.face svg{max-width:400px}}
+</style>
+<div class="note"><p>Sito di esempio: salone, indirizzo e prezzi sono inventati.</p></div>
+<header><div class="in">
+  <a class="logo" href="#inizio">Ricciolo</a>
+  <nav aria-label="Menu"><a href="#listino">Listino</a><a href="#lavori">Lavori</a><a href="#buono">Buono regalo</a><a href="#orari">Orari</a></nav>
+  <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Ricciolo!%20Vorrei%20prenotare%20un%20appuntamento.">Prenota</a>
+</div></header>
+<section class="hero" id="inizio"><div class="in">
+  <div class="txt">
+    <h1>Prova taglio e colore, poi prenota</h1>
+    <p>Parrucchiere e barbiere, per lei e per lui.</p>
+    <div class="pick"><b id="lt">Taglio</b><div id="tagli" role="group" aria-labelledby="lt"></div></div>
+    <div class="pick"><b id="lc" aria-live="polite">Colore: rame</b><div id="tinte" role="group" aria-label="Colore dei capelli"></div></div>
+    <a class="btn" id="scelto" target="_blank" rel="noopener" href="https://wa.me/">Prenota questo look su WhatsApp</a>
+  </div>
+  <div class="face" id="ritratto"></div>
+</div></section>
+<div class="pole" aria-hidden="true"></div>
+
+<style>
+.list{background:#fff}.list .top{display:grid;gap:12px;margin-bottom:clamp(28px,4vw,46px)}
+#cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+#cols article{border-radius:22px;padding:26px clamp(18px,2.4vw,32px) 16px;background:var(--b);color:var(--f)}
+#cols .h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}#cols .h h3{font-size:34px}
+#cols .h svg{width:112px;height:92px;flex:none}
+#cols a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:54px;padding:10px 0;border-top:1.5px solid color-mix(in srgb,var(--f) 28%,transparent);text-decoration:none;font-size:18px;font-weight:500;line-height:1.25}
+#cols a:hover{text-decoration:underline;text-underline-offset:5px}
+#cols span{font:400 24px/1 Shrikhand,serif;white-space:nowrap}
+#cols :focus-visible{outline-color:var(--f)}
+@media(max-width:720px){#cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band list" id="listino"><div class="in">
+  <div class="top"><h2>Listino</h2><p>Tocca un servizio: si apre WhatsApp con il messaggio già scritto.</p></div>
+  <div id="cols"></div>
+</div></section>
+
+<style>
+.works{background:var(--mist)}.works .top{display:grid;gap:12px;margin-bottom:clamp(24px,4vw,42px)}
+#foto{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+#foto figure{margin:0}#foto .q{border-radius:18px;overflow:hidden;background:var(--b)}#foto svg{display:block;width:100%;height:auto}
+#foto figcaption{font-weight:600;padding-top:10px;line-height:1.3}
+@media(max-width:820px){#foto{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band works" id="lavori"><div class="in">
+  <div class="top"><h2>I nostri lavori</h2><p>Qui ci vanno le foto vere dei tuoi tagli. In questo esempio ci sono dei disegni.</p></div>
+  <div id="foto"></div>
+</div></section>
+
+<style>
+.gift{background:var(--red);color:#fff}
+.gift .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(30px,5vw,72px);align-items:center}
+.gift .txt{display:grid;gap:20px;justify-items:start}.gift svg{display:block;width:100%;height:auto}
+.gift .btn{background:#fff;color:var(--ink)}.gift .btn:hover{background:var(--mist)}.gift :focus-visible{outline-color:#fff}
+@media(max-width:720px){.gift .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band gift" id="buono"><div class="in">
+  <div class="txt"><h2>Regala un nuovo taglio</h2><p>Scegli un servizio o un importo. Il buono lo ritiri stampato in salone o te lo mandiamo su WhatsApp.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Ricciolo!%20Vorrei%20un%20buono%20regalo.">Chiedi un buono regalo</a></div>
+  <svg viewBox="0 0 600 330" role="img" aria-label="Buono regalo del salone con forbici e pettine">
+    <rect x="34" y="40" width="546" height="272" rx="20" fill="#7d120c"/>
+    <g transform="rotate(-2 300 165)"><rect x="20" y="22" width="546" height="272" rx="20" fill="#fff"/>
+      <path d="M396 22H546Q566 22 566 42V274Q566 294 546 294H396Z" fill="#74c0f7"/><path d="M396 22V294" stroke="#17152b" stroke-width="3" stroke-dasharray="3 11" stroke-linecap="round"/>
+      <text x="50" y="98" font-family="Shrikhand,Cooper Black,serif" font-size="42" fill="#17152b">Buono regalo</text>
+      <g font-family="Outfit,sans-serif" font-size="19" fill="#17152b"><text x="52" y="156">Per</text><text x="52" y="202">Da</text><text x="52" y="248">Vale</text></g>
+      <path d="M102 160H366M102 206H366M102 252H366" stroke="#17152b" stroke-width="1.500"/>
+      <use href="#forb" x="410" y="62" width="142" height="192"/></g>
+  </svg>
+</div></section>
+
+<style>
+.info .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,84px)}.info h2{margin-bottom:20px}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:2px solid var(--ink)}dt{font-weight:600}dd{margin:0;text-align:right}
+.where{display:grid;gap:14px;align-content:start;justify-items:start}.where h2{margin-bottom:6px}.where p{font-size:19px}
+footer{background:var(--ink);color:#fff;padding:30px max(5vw,18px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:baseline}footer p{font-size:15px}
+@media(max-width:720px){.info .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band info" id="orari"><div class="in">
+  <div><h2>Orari</h2><dl>
+    <div><dt>Martedì – giovedì</dt><dd>9:00 – 19:00</dd></div>
+    <div><dt>Venerdì</dt><dd>9:00 – 20:00</dd></div>
+    <div><dt>Sabato</dt><dd>8:30 – 18:00</dd></div>
+    <div><dt>Domenica e lunedì</dt><dd>Chiuso</dd></div></dl></div>
+  <div class="where"><h2>Dove siamo</h2><p>Via delle Magnolie 7, angolo piazza<br>Fermata del bus davanti alla porta</p>
+    <p>Per un colore scrivici prima: ti diciamo quanto tempo serve.</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Ricciolo!%20Vorrei%20un'informazione.">Scrivici su WhatsApp</a></div>
+</div></section>
+<div class="pole" aria-hidden="true"></div>
+<footer><div class="in"><span class="logo">Ricciolo</span><p>Esempio di sito preparato da Gabriele</p></div></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="forb" viewBox="0 0 142 192"><path d="M52 4Q66 40 78 104L66 112Q48 60 52 4Z" fill="#dfe6ee"/><path d="M52 4Q66 40 78 104L72 108Q56 60 52 4Z" fill="#aab6c4"/><path d="M92 4Q96 60 76 112L64 104Q76 40 92 4Z" fill="#fff"/><path d="M92 4Q96 60 76 112L70 108Q86 60 92 4Z" fill="#c4ced9"/><g fill="none" stroke-width="12"><ellipse cx="42" cy="150" rx="22" ry="29" transform="rotate(22 42 150)" stroke="#d42a20"/><ellipse cx="102" cy="150" rx="22" ry="29" transform="rotate(-22 102 150)" stroke="#a81c14"/></g><path d="M66 104L56 126M77 104L88 126" stroke="#17152b" stroke-width="11" stroke-linecap="round"/><circle cx="71" cy="102" r="8" fill="#f5b83d"/></symbol>
+</defs></svg>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const face=m=>`<path d="M258 370H342V500Q300 548 258 500Z" fill="#c98663"/><path d="M258 392Q300 436 342 392V372H258Z" fill="#a9684a"/>
+<path d="M70 640C82 540 176 502 254 484Q300 536 346 484C424 502 518 540 530 640Z" fill="${m?'#17152b':'#fff'}"/><path d="M404 508C468 524 508 560 520 640H430Q440 562 404 508Z" fill="${m?'#000':'#c9dff0'}" opacity=".8"/><path d="M254 484Q300 536 346 484L356 494Q300 562 244 494Z" fill="#d42a20"/>
+<ellipse cx="207" cy="288" rx="17" ry="28" fill="#c98663"/><ellipse cx="393" cy="288" rx="17" ry="28" fill="#b8744f"/>
+<path d="M208 226C208 140 392 140 392 226V292C392 362 346 410 300 410C254 410 208 362 208 292Z" fill="#e3a27e"/><path d="M344 170C380 184 392 204 392 232V292C392 362 346 410 300 410C356 372 372 280 344 170Z" fill="#c98663" opacity=".75"/>
+<g fill="#d8654f" opacity=".32"><circle cx="238" cy="326" r="20"/><circle cx="360" cy="326" r="20"/></g>`;
+const feat=m=>`<g fill="none" stroke="#17152b" stroke-linecap="round"><path d="${m?'M232 254Q256 242 282 252M320 252Q344 242 368 254':'M234 252Q256 238 280 248M320 248Q344 238 366 252'}" stroke-width="${m?9:5}"/><path d="M234 288Q256 270 280 286M320 286Q344 270 366 288" stroke-width="5"/>${m?'':'<path d="M234 288L225 281M366 288L375 281" stroke-width="4"/>'}</g>
+<g fill="#17152b"><circle cx="258" cy="290" r="10"/><circle cx="342" cy="290" r="10"/></g><g fill="#fff"><circle cx="255" cy="286" r="3.500"/><circle cx="339" cy="286" r="3.500"/></g>
+<path d="M302 292Q312 322 306 334Q298 341 288 335" fill="none" stroke="#a9684a" stroke-width="5" stroke-linecap="round"/>
+${m?'<path d="M276 364Q300 382 326 362" fill="none" stroke="#7d3a2b" stroke-width="6" stroke-linecap="round"/>':'<path d="M270 362Q286 350 300 356Q314 350 330 362Q300 392 270 362Z" fill="#c23a32"/><path d="M270 362Q300 368 330 362" stroke="#8f211c" stroke-width="3" fill="none"/>'}`;
+const hi=d=>`<path d="${d}" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".28"/>`, sh=d=>`<path d="${d}" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" opacity=".2"/>`;
+const H='<path class="hr" style="fill:var(--h)" d="';
+const cuts={
+lungo:{n:'Lungo mosso',back:H+'M300 78C176 72 122 160 138 256C146 312 92 340 104 410C112 456 78 482 96 540C112 598 206 606 246 552H354C394 606 488 598 504 540C522 482 488 456 496 410C508 340 454 312 462 256C478 160 424 72 300 78Z"/>'+'<path d="M300 78C424 72 478 160 462 256C454 312 508 340 496 410C488 456 522 482 504 540C488 598 394 606 354 552C420 480 380 380 404 280Z" opacity=".16"/>'+hi('M160 260C166 330 122 350 130 412')+sh('M196 330C184 390 150 420 160 482C168 526 196 540 206 566')+sh('M420 330C424 390 456 420 446 482C438 526 414 540 402 566')+hi('M128 470C116 500 122 526 134 546'),
+front:H+'M318 92C214 78 172 160 190 292C196 326 176 350 178 384C206 364 214 330 212 288C214 236 246 208 286 188C318 172 336 150 342 124C348 172 388 206 392 288C392 330 400 364 424 384C424 350 406 326 412 292C430 160 404 92 318 92Z"/>'+hi('M212 192C230 154 262 130 304 122')+sh('M224 226C244 196 286 176 318 142')+sh('M360 150C382 176 398 206 402 246')},
+caschetto:{n:'Caschetto',back:H+'M300 76C172 74 132 172 142 282C146 336 134 380 146 416C176 436 226 428 244 396H356C374 428 424 436 454 416C466 380 454 336 458 282C468 172 428 74 300 76Z"/>',
+front:H+'M300 90C194 88 158 176 170 292C174 344 162 384 168 410C196 420 226 408 236 388C214 344 212 290 214 238Q300 214 386 238C388 290 386 344 364 388C374 408 404 420 432 410C438 384 426 344 430 292C442 176 406 88 300 90Z"/><path d="M300 90C406 88 442 176 430 292C426 344 438 384 432 410C404 420 374 408 364 388C386 344 388 290 386 238L350 228C370 180 350 120 300 90Z" opacity=".16"/>'+hi('M202 198C222 156 256 134 300 130')+sh('M250 224C250 190 262 160 286 140')+sh('M330 222C334 190 330 162 316 142')+sh('M190 270C188 320 196 360 188 396')+sh('M410 270C412 320 404 360 412 396')},
+corto:{n:'Corto',back:H+'M300 84C188 84 166 178 188 292L214 318V230H386V318L412 292C434 178 412 84 300 84Z"/>',
+front:H+'M196 292C172 170 214 82 318 78C410 76 440 176 406 292C400 254 392 226 376 204C340 226 288 226 250 204C234 222 222 252 214 288Q208 312 200 306Z"/><path d="M318 78C410 76 440 176 406 292C400 254 392 226 376 204C372 150 352 108 318 78Z" opacity=".16"/>'+hi('M214 190C230 142 266 116 312 112')+sh('M258 196C282 180 304 152 312 122')+sh('M302 212C334 196 354 166 356 132')+sh('M362 206C384 188 392 168 392 148')},
+barba:{n:'Sfumato e barba',m:1,back:'<path class="hr" style="fill:var(--h)" opacity=".6" d="M206 292C188 220 196 160 236 138H364C404 160 412 220 394 292L386 236H214Z"/>',
+front:H+'M210 206C176 116 238 54 336 66C414 60 430 140 390 206C366 178 330 170 296 180C262 172 230 182 210 206Z"/><path d="M336 66C414 60 430 140 390 206C376 190 358 180 340 176C366 140 362 98 336 66Z" opacity=".18"/>'+hi('M222 158C232 118 268 94 314 96')+sh('M252 172C262 140 284 118 312 110')+sh('M306 174C330 158 348 136 350 108')+H+'M206 286C200 372 244 444 300 444C356 444 400 372 394 286C388 326 366 344 340 342C322 334 278 334 260 342C234 344 212 326 206 286ZM268 362Q300 350 332 362Q326 384 300 386Q274 384 268 362Z" fill-rule="evenodd"/><path d="M394 286C400 372 356 444 300 444C350 420 368 380 366 338Q386 324 394 286Z" opacity=".18"/>'+sh('M252 384Q262 410 282 424')+sh('M330 414Q346 402 352 384')}};
+const draw=(k,c,lab,vb='40 40 520 560')=>{const x=cuts[k];return `<svg viewBox="${vb}" role="img" aria-label="${lab}" style="--h:${c}">${x.back}${face(x.m)}${x.front}${feat(x.m)}</svg>`};
+const T=[["Nero","#2a2024"],["Castano","#643a24"],["Rame","#c9521d"],["Biondo miele","#e0a53f"],["Platino","#f0e2bd"],["Ciliegia","#8f1a30"],["Rosa","#ee86ac"],["Argento","#aab0ba"]];
+let k='lungo',t=2;if(location.hash==='#barba'){k='barba';t=1}
+$('tagli').innerHTML=Object.entries(cuts).map(([i,x])=>`<button type="button" data-k="${i}">${x.n}</button>`).join('');
+$('tinte').innerHTML=T.map(([n,c],i)=>`<button type="button" data-t="${i}" aria-label="${n}" style="background:${c}"></button>`).join('');
+const wa=s=>'https://wa.me/?text='+encodeURIComponent(s);
+const show=()=>{const n=T[t][0].toLowerCase(),c=cuts[k].n;$('ritratto').innerHTML=draw(k,T[t][1],`Ritratto con taglio ${c.toLowerCase()}, colore ${n}`);$('lc').textContent='Colore: '+n;$('scelto').href=wa(`Ciao Ricciolo! Vorrei prenotare questo look: ${c.toLowerCase()}, colore ${n}. Quando avete posto?`);
+for(const b of $('tagli').children)b.setAttribute('aria-pressed',b.dataset.k===k);for(const b of $('tinte').children)b.setAttribute('aria-pressed',+b.dataset.t===t)};
+$('tagli').addEventListener('click',e=>{const b=e.target.closest('button');if(b){k=b.dataset.k;show()}});
+$('tinte').addEventListener('click',e=>{const b=e.target.closest('button');if(b){t=+b.dataset.t;show()}});show();
+const I={
+Donna:'<path d="M14 30Q14 8 40 8H70Q92 8 92 30T70 52H40Q14 52 14 30Z" fill="#d42a20"/><path d="M58 52H70Q92 52 92 30T70 8H60Q80 28 58 52Z" fill="#a81c14"/><path d="M92 18L108 12V48L92 42Z" fill="#17152b"/><path d="M36 50L30 86Q42 94 52 86L56 52Z" fill="#17152b"/><circle cx="34" cy="30" r="12" fill="#fff"/><circle cx="34" cy="30" r="5" fill="#17152b"/>',
+Uomo:'<rect x="42" y="4" width="28" height="10" rx="4" fill="#f5b83d"/><rect x="36" y="14" width="40" height="64" fill="#fff"/><path d="M36 30L76 14V26L36 42ZM36 66L76 50V62L36 78Z" fill="#d42a20"/><path d="M36 48L76 32V44L36 60Z" fill="#1f5fc4"/><path d="M62 14H76V78H62Z" fill="#17152b" opacity=".18"/><rect x="30" y="78" width="52" height="11" rx="4" fill="#f5b83d"/>',
+Colore:'<path d="M12 40H84Q84 80 48 80T12 40Z" fill="#fff"/><path d="M58 40H84Q84 80 48 80Q66 66 58 40Z" fill="#c9dff0"/><ellipse cx="48" cy="40" rx="36" ry="9" fill="#c9521d"/><path d="M60 40L96 6L104 14L70 44Z" fill="#17152b"/><path d="M50 32L62 28L70 44L56 50Z" fill="#f5b83d"/>',
+Cura:'<rect x="24" y="30" width="34" height="58" rx="8" fill="#d42a20"/><path d="M46 30H50Q58 30 58 38V80Q58 88 50 88H42Q52 60 46 30Z" fill="#a81c14"/><path d="M36 30V16H26V8H48V16H46V30Z" fill="#17152b"/><rect x="30" y="50" width="22" height="18" rx="3" fill="#fff"/><rect x="66" y="52" width="38" height="36" rx="8" fill="#f5b83d"/><path d="M92 52H96Q104 52 104 60V80Q104 88 96 88H86Q96 70 92 52Z" fill="#c98a1c"/><rect x="63" y="44" width="44" height="12" rx="4" fill="#fff"/>'};
+const L=[["Donna","#74c0f7","#17152b",[["Taglio",28],["Piega corta",18],["Piega lunga",24],["Taglio e piega",42]]],["Uomo","#17152b","#fff",[["Taglio",20],["Barba",12],["Taglio e barba",30],["Taglio bambino",15]]],["Colore","#ffd77a","#17152b",[["Tonalizzante",20],["Ricrescita",35],["Colore completo",50],["Balayage",90]]],["Cura","#e3f3ff","#17152b",[["Maschera ricostruente",15],["Trattamento anticaduta",20],["Acconciatura",60],["Cheratina",80]]]];
+$('cols').innerHTML=L.map(([n,b,f,r])=>`<article style="--b:${b};--f:${f}"><div class="h"><h3>${n}</h3><svg viewBox="0 0 112 92" aria-hidden="true">${I[n]}</svg></div>${r.map(([s,p])=>`<a target="_blank" rel="noopener" href="${wa(`Ciao Ricciolo! Vorrei prenotare: ${n} - ${s} (${p} €). Quando avete posto?`)}">${s}<span>${p} €</span></a>`).join('')}</article>`).join('');
+$('foto').innerHTML=[["caschetto",6,"#ffd77a","Caschetto rosa con frangia"],["barba",0,"#74c0f7","Sfumatura e barba"],["lungo",3,"#d42a20","Biondo miele, mosso"],["corto",7,"#17152b","Corto argento"]].map(([c,i,b,d])=>`<figure><div class="q" style="--b:${b}">${draw(c,T[i][1],d,'60 40 480 560')}</div><figcaption>${d}</figcaption></figure>`).join('');
+}
+</script>
+</body>
+</html>
