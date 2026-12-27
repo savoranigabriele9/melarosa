@@ -3,165 +3,149 @@
 <head>
 <meta charset="utf-8">
 <title>Ricciolo parrucchiere e barbiere</title>
-<meta name="description" content="Esempio di sito semplice per parrucchieri e barbieri: prezzi chiari, orari, servizio a casa e pulsanti grandi per chiamare o scrivere.">
+<meta name="description" content="Esempio di sito elegante e semplice per parrucchieri e barbieri: servizi, prezzi, orari e pulsanti grandi per chiamare o scrivere.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Ricciolo, sito di esempio per parrucchieri e barbieri">
-<meta property="og:description" content="Esempio di sito semplice per parrucchieri e barbieri: prezzi chiari, orari, servizio a casa e pulsanti grandi per chiamare o scrivere.">
+<meta property="og:description" content="Esempio di sito elegante e semplice per parrucchieri e barbieri: servizi, prezzi, orari e pulsanti grandi per chiamare o scrivere.">
 <meta property="og:url" content="https://savoranigabriele9.github.io/melarosa/salone/">
 <meta property="og:image" content="https://savoranigabriele9.github.io/melarosa/salone/anteprima.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2374c0f7'/%3E%3Crect x='20' y='12' width='24' height='40' fill='%23fff'/%3E%3Cpath d='M20 24L44 12V22L20 34zM20 46L44 34V44L28 52H20z' fill='%23d42a20'/%3E%3Cpath d='M20 35L44 23V33L20 45z' fill='%231f5fc4'/%3E%3Crect x='16' y='6' width='32' height='8' rx='3' fill='%2317152b'/%3E%3Crect x='16' y='50' width='32' height='8' rx='3' fill='%2317152b'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b1838'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23d8cbe9' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='32' fill='%23fff'%3ER%3C/text%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito+Sans:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Mulish:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light;--sky:#8fcdf8;--ink:#17152b;--red:#c8231a;--sun:#ffdd8a;--mist:#e9f5ff}
+:root{color-scheme:light;--mel:#2b1838;--mel2:#3b2449;--lil:#d8cbe9;--perla:#f7f4fa;--rosso:#b01c33}
 *{box-sizing:border-box;min-width:0}
 html{font-size:20px;scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}html.grande{font-size:24px}
-body{margin:0;background:var(--sky);color:var(--ink);font:1rem/1.5 "Nunito Sans",Verdana,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
-h1{font-size:clamp(1.8rem,4.6vw,2.9rem)}h2{font-size:clamp(1.65rem,3.4vw,2.3rem)}h3{font-size:1.45rem}
-p{margin:0;max-width:34em}svg{display:block;width:100%;height:auto}
-.logo,svg text{font-family:Shrikhand,"Cooper Black",Georgia,serif;font-weight:400}
-.band{padding:clamp(44px,5.500vw,80px) max(5vw,20px)}.in{max-width:1120px;margin:auto}
-.due{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,5vw,72px);align-items:center}
-.btn{display:flex;align-items:center;justify-content:center;gap:.6em;min-height:3.4rem;padding:.55rem 1.3rem;border:0;border-radius:16px;background:var(--ink);color:#fff;font:700 1.15rem/1.2 "Nunito Sans",Verdana,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
-.btn:hover{background:#34305a}.btn.c{background:var(--red)}.btn.c:hover{background:#a31a12}.btn svg{width:1.45em;height:1.45em;flex:none}
-:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
-.note{background:var(--ink);color:#fff;text-align:center;font-size:.75rem;padding:9px 12px}.note p{margin:auto}
-header{position:sticky;top:0;z-index:5;background:#fff;padding:10px max(5vw,20px)}
-header .in{display:flex;align-items:center;gap:26px}.logo{font-size:1.75rem;line-height:1.1;color:var(--red);text-decoration:none;margin-right:auto}
-header a:not(.logo){color:inherit;font-weight:700;padding:12px 0;text-underline-offset:5px}
-#piu{min-height:48px;padding:6px 16px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);font:700 .85rem "Nunito Sans",Verdana,sans-serif;cursor:pointer}
-#piu[aria-pressed=true]{background:var(--ink);color:#fff}
-.hero{padding-bottom:0;overflow:clip}.hero svg.p{overflow:visible}.hero .t{position:relative;z-index:1}.hero .due{align-items:end}.hero .t{display:grid;gap:22px;padding-bottom:clamp(44px,6vw,84px)}.hero .t p{font-size:1.15rem}
-.tasti{display:grid;gap:14px;max-width:440px}#stato{font-weight:700}
-.list{background:#fff}.list h2{margin-bottom:26px}.list .due{align-items:start}
-.list h3{padding:.5rem 1rem;border-radius:14px;background:var(--sky)}#uomo h3{background:var(--sun)}
-.list ul{list-style:none;margin:0;padding:0 1rem}.list li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:.78rem 0;border-bottom:2px solid #d3d6e2;font-size:1.12rem}.list li:last-child{border:0}.list b{font-size:1.3rem;white-space:nowrap}
-.casa{background:var(--sun)}.casa .t{display:grid;gap:20px;justify-items:start}.casa .t p{font-size:1.1rem}.casa svg{max-width:460px;margin:auto}
-.works{background:var(--mist)}.works p{margin:12px 0 28px}
-#foto{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}#foto figure{margin:0}#foto svg{border-radius:18px;background:var(--b)}#foto figcaption{font-weight:700;padding-top:10px;line-height:1.3}
-.info{padding-bottom:0}.info .due{align-items:end}.info .t{padding-bottom:clamp(30px,4vw,60px)}.info svg{overflow:visible}
-table{width:100%;border-collapse:collapse;margin:22px 0;font-size:1.08rem}th{text-align:left}td{text-align:right}th,td{padding:.6rem 0;border-bottom:2px solid var(--ink)}
-address{font-style:normal;font-size:1.12rem;line-height:1.6}
-footer{background:var(--ink);color:#fff;padding:30px max(5vw,20px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center}footer .logo{color:#fff}footer p{font-size:.85rem}
+body{margin:0;background:var(--mel);color:var(--mel);font:1rem/1.55 Mulish,Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.p{font-family:"Gilda Display",Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.05rem,5vw,3.5rem)}h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}h3{font-size:1.6rem}
+p{margin:0;max-width:32em}svg{display:block;width:100%;height:auto}
+.band{padding:clamp(52px,6.500vw,104px) max(5vw,20px)}.in{max-width:1140px;margin:auto}
+.due{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(34px,6vw,96px);align-items:center}
+.btn{display:flex;align-items:center;justify-content:center;gap:.6em;min-height:3.3rem;padding:.55rem 1.5rem;border:0;border-radius:4px;background:var(--rosso);color:#fff;font:700 1.08rem/1.2 Mulish,Verdana,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.btn:hover{background:#8e1226}.btn.w{background:#fff;color:var(--mel)}.btn.w:hover{background:var(--lil)}.btn svg{width:1.35em;height:1.35em;flex:none}
+:focus-visible{outline:3px solid var(--rosso);outline-offset:4px}.hero :focus-visible,.info :focus-visible,header :focus-visible{outline-color:#fff}
+.note{background:var(--lil);text-align:center;font-size:.74rem;padding:8px 12px}.note p{margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--mel);color:#fff;padding:12px max(5vw,20px)}
+header .in{display:flex;align-items:center;gap:30px}.logo{font-size:1.75rem;text-decoration:none;color:#fff;margin-right:auto}
+header a:not(.logo){color:inherit;text-decoration:none;font-weight:600;padding:12px 0}header a:not(.logo):hover{text-decoration:underline;text-underline-offset:7px}
+#piu{min-height:48px;padding:6px 16px;border:1.500px solid #fff;border-radius:4px;background:none;color:#fff;font:600 .82rem Mulish,Verdana,sans-serif;cursor:pointer}#piu:hover,#piu[aria-pressed=true]{background:#fff;color:var(--mel)}
+.hero{background:var(--mel);color:#fff;padding-block:0;overflow:clip}.hero .due{align-items:end;gap:clamp(10px,3vw,50px);grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+.hero .t{display:grid;gap:26px;padding-block:clamp(40px,5vw,72px) clamp(44px,6vw,90px);align-self:center}.hero .t>p{font-size:1.15rem}
+.tasti{display:grid;gap:14px;max-width:420px}#stato{text-wrap:balance;font-size:1rem!important;color:var(--lil)}
+.hero svg.r{overflow:visible;max-height:720px}
+.serv{background:#fff}.serv .due{align-items:start;margin-top:clamp(28px,4vw,52px)}
+.serv h3{padding-bottom:.6rem;border-bottom:3px solid var(--mel)}
+ul{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 20px;align-items:baseline;padding:.85rem 0;border-bottom:1px solid #cfc4da}
+li b{font-weight:700;font-size:1.12rem}li .p{font-size:1.5rem;white-space:nowrap}li span{grid-column:1;color:#5b4a68;font-size:.94rem}
+.casa{background:var(--lil)}.casa .t{display:grid;gap:22px;justify-items:start}.casa .t p{font-size:1.1rem}
+.works{background:var(--perla)}.works p{margin:14px 0 clamp(26px,3.5vw,44px)}
+#foto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,30px)}#foto figure{margin:0}#foto .q{background:var(--b);overflow:hidden}#foto figcaption{font:400 1.3rem/1.2 "Gilda Display",Georgia,serif;padding-top:14px}
+.info{background:var(--mel);color:#fff}.info .due{align-items:start}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:1.05rem}th{text-align:left;font-weight:600}td{text-align:right}th,td{padding:.7rem 0;border-bottom:1px solid #6d587c}
+address{font-style:normal;font-size:1.1rem;line-height:1.7;margin:22px 0 28px}address b{font:400 1.6rem/1.3 "Gilda Display",Georgia,serif;display:block}
+footer{background:var(--mel);color:#fff;padding:0 max(5vw,20px) 34px}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:baseline;border-top:1px solid #6d587c;padding-top:26px}footer p{font-size:.85rem}
 #sotto{display:none}
-#avviso{position:fixed;z-index:8;left:50%;bottom:24px;transform:translateX(-50%);width:min(560px,calc(100% - 32px));background:#fff;border:3px solid var(--ink);border-radius:16px;padding:16px 20px;font-weight:700}#avviso[hidden]{display:none}
-@media(max-width:900px){header a:not(.logo){display:none}#foto{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#avviso{position:fixed;z-index:8;left:50%;bottom:24px;transform:translateX(-50%);width:min(560px,calc(100% - 32px));background:#fff;color:var(--mel);border:2px solid var(--mel);border-radius:4px;padding:16px 20px;font-weight:600;box-shadow:0 10px 30px #0004}#avviso[hidden]{display:none}
+@media(max-width:900px){header a:not(.logo){display:none}}
 @media(max-width:760px){
- .due{grid-template-columns:minmax(0,1fr)}.hero{padding-top:26px}.hero .due{gap:14px}.hero .t{padding-bottom:0;gap:16px}.tasti{max-width:none}
- .hero svg.p{max-width:360px;margin:auto}.casa svg{max-width:300px}.info .due{gap:0}
- #sotto{position:sticky;bottom:0;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:2px solid var(--ink)}#sotto .btn{min-height:58px;padding:6px;font-size:20px}.tasti .btn{padding-inline:.6rem}
+ .due,.hero .due{grid-template-columns:minmax(0,1fr)}.hero .t{padding-block:30px 6px;gap:20px}.tasti{max-width:none}.hero svg.r{max-width:460px;margin:auto}
+ .hero .tasti{display:none}
+ .casa svg{max-width:340px;margin:auto}
+ #sotto{position:sticky;bottom:0;z-index:6;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--lil)}#sotto .btn{min-height:58px;padding:6px;font-size:19px}.tasti .btn{padding-inline:.6rem}
  #avviso{bottom:100px}}
+@media(max-width:560px){#foto{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}#foto figure:first-child{grid-column:1/-1}#foto figcaption{padding-top:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="note"><p>Sito di esempio: salone, indirizzo e prezzi sono inventati.</p></div>
-<header><div class="in"><a class="logo" href="#inizio">Ricciolo</a><a href="#prezzi">Prezzi</a><a href="#casa">A casa tua</a><a href="#orari">Orari</a><button type="button" id="piu" aria-pressed="false">Testo più grande</button></div></header>
+<header><div class="in"><a class="logo" href="#inizio">Ricciolo</a><a href="#servizi">Servizi</a><a href="#casa">A domicilio</a><a href="#orari">Orari</a><button type="button" id="piu" aria-pressed="false">Testo più grande</button></div></header>
 <main>
 <section class="band hero" id="inizio"><div class="in due">
-  <div class="t"><h1 id="tit">Parrucchiere per donna e uomo</h1><p>Chiamaci o scrivici: troviamo insieme il giorno giusto per te.</p>
-    <div class="tasti"><button type="button" class="btn c chiama"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tel"/></svg>Chiama il salone</button><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#msg"/></svg>Scrivi su WhatsApp</a></div>
+  <div class="t"><h1>Il piacere di sentirsi in ordine</h1><p id="sub">Taglio, piega e colore su appuntamento, in un salone tranquillo dove c'è tempo per Lei.</p>
+    <div class="tasti"><button type="button" class="btn chiama"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tel"/></svg>Chiami il salone</button><a class="btn w wa" target="_blank" rel="noopener" href="https://wa.me/"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#msg"/></svg>Ci scriva su WhatsApp</a></div>
     <p id="stato"></p></div>
-  <svg class="p" id="specchio" viewBox="0 0 600 600" role="img" aria-label="Clienti del salone davanti allo specchio"></svg>
+  <svg class="r" id="ritratto" viewBox="60 40 640 720" role="img"></svg>
 </div></section>
-<section class="band list" id="prezzi"><div class="in"><h2>Prezzi</h2><div class="due" id="listino"></div></div></section>
+<section class="band serv" id="servizi"><div class="in"><h2>I nostri servizi</h2><div class="due" id="listino"></div></div></section>
 <section class="band casa" id="casa"><div class="in due">
-  <div class="t"><h2>Veniamo anche a casa tua</h2><p>Se fai fatica a uscire, veniamo noi con tutto il necessario. Taglio e piega a domicilio, martedì e giovedì mattina.</p><p><b>10 € in più</b> sul prezzo del salone.</p><button type="button" class="btn c chiama"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tel"/></svg>Chiama e chiedi</button></div>
-  <svg viewBox="0 0 460 330" role="img" aria-label="La valigetta del parrucchiere con forbici, pettine e spazzola"><path d="M20 300H440V312H20Z" fill="#17152b"/><path d="M150 140V104Q150 78 176 78H284Q310 78 310 104V140H286V102H174V140Z" fill="#17152b"/>
-    <g transform="translate(300 6) rotate(14)"><path d="M0 24Q0 0 20 0T40 24V84H0Z" fill="#17152b"/><path d="M12 84H28V160H12Z" fill="#8fcdf8"/><path d="M-9 24H0M-9 40H0M-9 56H0M-9 72H0M40 24H49M40 40H49M40 56H49M40 72H49" stroke="#17152b" stroke-width="6" stroke-linecap="round"/></g><use href="#forb" x="86" y="6" width="112" height="152" transform="rotate(180 142 82)"/>
-    <rect x="50" y="130" width="360" height="172" rx="22" fill="#c8231a"/><path d="M330 130H388Q410 130 410 152V280Q410 302 388 302H290Q340 220 330 130Z" fill="#981912"/><path d="M50 196H410V212H50Z" fill="#fff"/><rect x="204" y="180" width="52" height="48" rx="9" fill="#ffdd8a"/><rect x="221" y="196" width="18" height="16" rx="4" fill="#17152b"/><text x="112" y="272" font-size="38" fill="#fff">Ricciolo</text></svg>
-</div></section>
-<section class="band works" id="lavori"><div class="in"><h2>I nostri lavori</h2><p>Qui ci vanno le foto vere dei tuoi tagli. In questo esempio ci sono dei disegni.</p><div id="foto"></div></div></section>
-<section class="band info" id="orari"><div class="in due">
-  <div class="t"><h2>Orari e indirizzo</h2><table><tbody><tr><th scope="row">Da martedì a giovedì</th><td>9:00 – 19:00</td></tr><tr><th scope="row">Venerdì</th><td>9:00 – 20:00</td></tr><tr><th scope="row">Sabato</th><td>8:30 – 18:00</td></tr><tr><th scope="row">Domenica e lunedì</th><td>Chiuso</td></tr></tbody></table>
-    <address><b>Via delle Magnolie 7</b>, angolo piazza<br>La fermata del bus è davanti alla porta.<br>Si entra senza gradini.</address></div>
-  <svg viewBox="0 0 640 470" role="img" aria-label="La vetrina del salone, con tenda a righe e insegna">
-    <path d="M-900 440H1600V470H-900Z" fill="#17152b"/>
-    <path d="M40 40H560V440H40Z" fill="#1f5fc4"/><path d="M470 40H560V440H520Z" fill="#174a9c"/><path d="M28 24H572V48H28Z" fill="#17152b"/>
-    <path d="M70 62H530V128H70Z" fill="#fff"/><text x="300" y="112" text-anchor="middle" font-size="52" fill="#d42a20">Ricciolo</text>
-    <path d="M70 196H352V384H70Z" fill="#17152b"/><path d="M80 196H342V374H80Z" fill="#fff0c9"/>
-    <path d="M80 330H342V374H80Z" fill="#f0c56a"/>
-    <g><path d="M112 214H176V292Q176 298 170 298H118Q112 298 112 292Z" fill="#74c0f7"/><path d="M122 214H140L118 290V240Z" fill="#fff" opacity=".6"/><path d="M106 304H182V311H106Z" fill="#17152b"/><path d="M120 288H129V304H120ZM133 280H143V304H133ZM150 284H158V304H150Z" fill="#d42a20"/></g>
-    <g transform="translate(206 0)"><path d="M20 262Q20 250 32 250H64Q76 250 76 262V318H20Z" fill="#d42a20"/><path d="M56 250H64Q76 250 76 262V318H60Z" fill="#a81c14"/><path d="M30 232H66V248H30Z" fill="#d42a20"/><path d="M8 296H88V308H8ZM14 318H82V332H14Z" fill="#17152b"/><path d="M43 332H53V362H43ZM24 362H72V370H24Z" fill="#8c97a5"/></g>
-    <path d="M80 196H160L96 374H80Z" fill="#fff" opacity=".28"/><path d="M62 384H360V398H62Z" fill="#fff"/><path d="M62 398H360V440H62Z" fill="#174a9c"/>
-    <path d="M384 196H512V440H384Z" fill="#17152b"/><path d="M398 210H498V392H398Z" fill="#fff0c9"/><path d="M398 210H452L410 392H398Z" fill="#fff" opacity=".5"/><path d="M484 304H492V346H484Z" fill="#ffd77a"/>
-    <path d="M448 236L414 262M448 236L482 262" stroke="#17152b" stroke-width="2.500"/><rect x="406" y="260" width="84" height="34" rx="6" fill="#d42a20" id="tagbg"/><text class="s" id="tag" x="448" y="283" text-anchor="middle" font-size="18" font-weight="600" fill="#fff" style="font-family:Nunito Sans,sans-serif"></text>
-    <g id="tenda"></g>
-    <g transform="translate(578 214)"><path d="M-18 40H4V50H-18ZM-18 150H4V160H-18Z" fill="#17152b"/><rect x="0" y="16" width="36" height="168" fill="#fff"/><path d="M0 52L36 24V50L0 78ZM0 118L36 90V116L0 144ZM0 184L36 156V182L34 184Z" fill="#d42a20"/><path d="M0 85L36 57V83L0 111ZM0 151L36 123V149L0 177Z" fill="#1f5fc4"/><path d="M24 16H36V184H24Z" fill="#17152b" opacity=".2"/><path d="M-5 16Q-5 -4 18 -4T41 16ZM-5 184H41Q41 202 18 202T-5 184Z" fill="#ffd77a"/></g>
-    <path d="M4 440V226H10V440Z" fill="#17152b"/><rect x="-22" y="196" width="58" height="46" rx="8" fill="#ffd77a"/><text class="s" x="7" y="226" text-anchor="middle" font-size="20" font-weight="600" fill="#17152b" style="font-family:Nunito Sans,sans-serif">Bus</text>
+  <div class="t"><h2>Il salone, a casa Sua</h2><p>Se preferisce non uscire, veniamo noi con tutto il necessario. Il martedì e il giovedì mattina, su appuntamento.</p><p>Supplemento di 10 € sul prezzo del salone.</p><button type="button" class="btn chiama"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tel"/></svg>Chiami per informazioni</button></div>
+  <svg viewBox="0 0 520 420" role="img" aria-label="Specchio a mano, spazzola e flacone d'argento">
+    <defs><linearGradient id="arg" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#c3b9d2"/><stop offset="1" stop-color="#8d809f"/></linearGradient><linearGradient id="spe" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9a6d2"/></linearGradient></defs>
+    <path d="M0 340H520V420H0Z" fill="#2b1838"/><path d="M0 340H520V352H0Z" fill="#4c3260"/>
+    <g transform="translate(12 18) rotate(16 180 200) scale(.82)"><path d="M168 268H196L204 392Q204 408 182 408T160 392Z" fill="url(#arg)"/><path d="M184 268H196L204 392Q204 408 182 408Q192 340 184 268Z" fill="#8d809f" opacity=".5"/><ellipse cx="182" cy="158" rx="104" ry="126" fill="url(#arg)"/><ellipse cx="182" cy="158" rx="86" ry="107" fill="url(#spe)"/><path d="M118 210L214 58Q236 70 250 92L150 252Q130 236 118 210Z" fill="#fff" opacity=".5"/></g>
+    <path d="M330 190Q330 176 344 176H416Q430 176 430 190V326Q430 340 416 340H344Q330 340 330 326Z" fill="#b01c33"/><path d="M400 176H416Q430 176 430 190V326Q430 340 416 340H384Q414 260 400 176Z" fill="#7e0f22"/><path d="M342 192H352V322H342Z" fill="#fff" opacity=".4"/><path d="M356 150H404V176H356Z" fill="url(#arg)"/><path d="M350 104Q350 92 362 92H398Q410 92 410 104V150H350Z" fill="#2b1838"/><path d="M352 232H408V284H352Z" fill="#fff"/><text x="380" y="270" text-anchor="middle" font-family="Gilda Display,Georgia,serif" font-size="36" fill="#2b1838">R</text>
+    <path d="M452 300H500V340H452Z" fill="#fff"/><path d="M486 300H500V340H478Q488 322 486 300Z" fill="#a99cba"/><path d="M446 286H506V302H446Z" fill="url(#arg)"/>
   </svg>
+</div></section>
+<section class="band works" id="lavori"><div class="in"><h2>I nostri lavori</h2><p>In questo esempio ci sono dei disegni. Nel sito vero ci saranno le foto del salone.</p><div id="foto"></div></div></section>
+<section class="band info" id="orari"><div class="in due">
+  <div><h2>Orari</h2><table><tbody><tr><th scope="row">Da martedì a giovedì</th><td>9:00 – 19:00</td></tr><tr><th scope="row">Venerdì</th><td>9:00 – 20:00</td></tr><tr><th scope="row">Sabato</th><td>8:30 – 18:00</td></tr><tr><th scope="row">Domenica e lunedì</th><td>Chiuso</td></tr></tbody></table></div>
+  <div><h2>La aspettiamo</h2><address><b>Via delle Magnolie 7</b>Angolo piazza, con la fermata del bus davanti alla porta. Si entra senza gradini.</address>
+    <div class="tasti"><button type="button" class="btn chiama"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tel"/></svg>Chiami il salone</button></div></div>
 </div></section>
 </main>
 <footer><div class="in"><span class="logo">Ricciolo</span><p>Esempio di sito preparato da Gabriele, StudioAi</p></div></footer>
-<div id="sotto"><button type="button" class="btn c chiama"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tel"/></svg>Chiama</button><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#msg"/></svg>WhatsApp</a></div>
+<div id="sotto"><button type="button" class="btn chiama"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tel"/></svg>Chiama</button><a class="btn w wa" target="_blank" rel="noopener" href="https://wa.me/"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#msg"/></svg>WhatsApp</a></div>
 <div id="avviso" role="status" hidden>Questo è un esempio: nel sito vero, da qui parte la telefonata al salone.</div>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
   <symbol id="tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.600 2.500 9.800 3l1.300 4.700-2.300 2a13 13 0 0 0 5.500 5.500l2-2.300 4.700 1.300.5 3.200c.2 2-1.300 3.700-3.300 3.600C9.800 20.500 3.500 14.200 3 5.800 2.900 3.800 4.600 2.300 6.600 2.500Z"/></symbol>
-  <symbol id="msg" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c5.500 0 9.500 3.700 9.500 8.500S17.500 20 12 20c-1.300 0-2.600-.2-3.700-.6L3 21l1.500-4.300a8 8 0 0 1-2-5.200C2.500 6.700 6.500 3 12 3Z"/><path d="M7.500 9.500h9M7.500 13.500h6" stroke="#17152b" stroke-width="1.800" stroke-linecap="round"/></symbol>
-  <symbol id="forb" viewBox="0 0 142 192"><path d="M52 4Q66 40 78 104L66 112Q48 60 52 4Z" fill="#dfe6ee"/><path d="M52 4Q66 40 78 104L72 108Q56 60 52 4Z" fill="#aab6c4"/><path d="M92 4Q96 60 76 112L64 104Q76 40 92 4Z" fill="#fff"/><path d="M92 4Q96 60 76 112L70 108Q86 60 92 4Z" fill="#c4ced9"/><g fill="none" stroke-width="12"><ellipse cx="42" cy="150" rx="22" ry="29" transform="rotate(22 42 150)" stroke="#d42a20"/><ellipse cx="102" cy="150" rx="22" ry="29" transform="rotate(-22 102 150)" stroke="#a81c14"/></g><path d="M66 104L56 126M77 104L88 126" stroke="#17152b" stroke-width="11" stroke-linecap="round"/><circle cx="71" cy="102" r="8" fill="#f5b83d"/></symbol>
+  <symbol id="msg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.900" stroke-linejoin="round" d="M12 3.500c5 0 8.700 3.400 8.700 7.900S17 19.300 12 19.300c-1.300 0-2.500-.2-3.600-.6L3.500 20.300l1.400-4a7.500 7.500 0 0 1-1.600-4.900C3.300 6.900 7 3.500 12 3.500Z"/><path d="M8 10h8M8 13.500h5" stroke="currentColor" stroke-width="1.900" stroke-linecap="round"/></symbol>
 </defs></svg>
 <script>
 {
 const $=i=>document.getElementById(i),barbiere=location.hash==='#barba';
-/* ---------- Ritratti: luce da sinistra, ombra a destra ---------- */
-const linea=(d,c,w,o=1)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" opacity="${o}"/>`;
-const hi=d=>linea(d,'#fff',9,.35),sh=d=>linea(d,'#000',6,.17),ombra=d=>`<path d="${d}" opacity=".14"/>`,H=(d,o='')=>`<path fill="var(--h)" d="${d}" ${o}/>`;
-const ricci=a=>a.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--h)"/>`).join('')+`<g opacity=".14">${a.filter(c=>c[0]>338).map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>`+a.map(([x,y,r])=>{const q=r*.5;return linea(`M${x-q} ${y+q*.5}A${q} ${q} 0 1 1 ${x+q*.5} ${y+q*.8}`,'#000',5,.16)}).join('');
-const T={
-piega:{b:H('M300 72C176 68 132 156 146 256C150 316 178 352 216 350V240H384V350C422 352 450 316 454 256C468 156 424 68 300 72Z')+ombra('M300 72C424 68 468 156 454 256C450 316 422 352 384 350V240Z')+hi('M170 250C164 200 176 160 204 134')+sh('M184 300C172 262 176 222 190 194')+sh('M418 300C430 262 426 222 412 194'),
-f:H('M212 270C186 226 194 176 226 150C262 118 346 116 378 152C408 180 412 228 388 270C386 236 378 214 364 202C326 224 262 220 234 206C220 222 214 244 212 270Z')+ombra('M330 126C400 140 420 214 388 270C386 236 378 214 364 202L336 211C362 184 360 152 330 126Z')+hi('M226 178C244 152 272 140 302 140')+sh('M244 200C286 206 330 194 352 162')+sh('M232 192C262 182 290 168 304 146')},
-corto:{b:H('M300 84C188 84 166 178 188 292L214 318V230H386V318L412 292C434 178 412 84 300 84Z'),
-f:H('M196 292C172 170 214 82 318 78C410 76 440 176 406 292C400 254 392 226 376 204C340 226 288 226 250 204C234 222 222 252 214 288Q208 312 200 306Z')+ombra('M318 78C410 76 440 176 406 292C400 254 392 226 376 204C372 150 352 108 318 78Z')+hi('M214 190C230 142 266 116 312 112')+sh('M258 196C282 180 304 152 312 122')+sh('M302 212C334 196 354 166 356 132')},
-permanente:{b:H('M300 110C214 110 180 180 184 270L214 330H386L416 270C420 180 386 110 300 110Z')+ricci([[186,322,32],[170,272,36],[172,216,38],[192,164,40],[236,122,42],[300,106,44],[364,122,42],[408,164,40],[428,216,38],[430,272,36],[414,322,32]]),f:ricci([[212,226,26],[234,188,30],[278,168,32],[326,168,32],[368,190,30],[390,228,25]])},
-caschetto:{b:H('M300 76C172 74 132 172 142 282C146 330 138 360 150 384C180 402 226 396 244 370H356C374 396 420 402 450 384C462 360 454 330 458 282C468 172 428 74 300 76Z'),
-f:H('M318 92C214 78 164 160 172 292C174 336 168 360 176 380C206 384 226 370 230 350C212 320 210 290 214 262C222 226 250 206 286 188C318 172 336 150 342 124C348 172 388 206 390 262C392 300 388 330 370 350C376 372 398 384 424 380C432 360 426 336 428 292C436 160 404 92 318 92Z')+ombra('M342 124C420 130 436 200 428 292C426 336 432 360 424 380C398 384 376 372 370 350C388 330 392 300 390 262C388 206 348 172 342 124Z')+hi('M206 196C224 154 258 130 300 122')+sh('M224 226C244 196 286 176 318 142')+sh('M190 270C190 310 194 340 192 366')+sh('M408 270C410 310 406 340 408 366')},
-riga:{m:1,b:H('M206 292C186 210 196 150 240 128H360C404 150 414 210 394 292L386 230H214Z'),f:H('M206 236C188 150 238 96 314 98C394 98 418 160 394 238C390 218 384 204 374 194C326 200 280 186 252 156C246 184 214 196 206 236Z')+ombra('M314 98C394 98 418 160 394 238C390 218 384 204 374 194L340 192C362 160 352 120 314 98Z')+sh('M252 156C250 140 254 126 264 112')+hi('M280 138C300 122 326 118 350 126')+sh('M284 164C308 156 336 156 366 168')},
-lati:{m:1,b:H('M212 316C176 290 170 220 204 188L222 200V300ZM388 316C424 290 430 220 396 188L378 200V300Z')+ombra('M388 316C424 290 430 220 396 188L378 200V300Z'),f:hi('M246 192C262 178 282 172 302 172')}};
-const bocca='M268 362Q300 350 332 362Q326 384 300 386Q274 384 268 362Z',BARBA={
-piena:H(`M206 286C200 372 244 444 300 444C356 444 400 372 394 286C388 326 366 344 340 342C322 334 278 334 260 342C234 344 212 326 206 286Z${bocca}`,'fill-rule="evenodd"')+ombra('M394 286C400 372 356 444 300 444C350 420 368 380 366 338Q386 324 394 286Z')+sh('M252 384Q262 410 282 424'),
-baffi:H('M300 340C280 326 250 334 238 358C262 368 286 366 300 354C314 366 338 368 362 358C350 334 320 326 300 340Z')};
-let serie=0;
-/* k taglio, c colore capelli, v maglia (se manca, mantella), o occhiali, b barba, s pelle */
-const persona=({k,c,v,o,b,s=['#efc0a0','#dba380','#bb7c5a']})=>{const t=T[k],m=t.m,id='m'+(++serie),corpo='M62 660C78 540 176 504 252 484Q300 530 348 484C424 504 522 540 538 660Z';
-return `<g style="--h:${c}">${t.b}<path d="M258 370H342V500Q300 548 258 500Z" fill="${s[1]}"/><path d="M258 392Q300 436 342 392V372H258Z" fill="${s[2]}"/>
-<path d="${corpo}" fill="${v||'#fff'}"/>${v?'':`<clipPath id="${id}"><path d="${corpo}"/></clipPath><g clip-path="url(#${id})" fill="#c8231a">${[-300,-216,-132,-48,36,120,204].map(x=>`<path d="M${300+x*.2} 470L${300+x*1.25} 670H${342+x*1.25}L${308+x*.2} 470Z"/>`).join('')}</g>`}<path d="M410 502C480 526 526 566 538 660H446Q450 566 410 502Z" opacity=".14"/><path d="M252 484Q300 530 348 484L358 498Q300 560 242 498Z" fill="${v?'#fff':'#17152b'}"/>
-<ellipse cx="207" cy="288" rx="17" ry="28" fill="${s[1]}"/><ellipse cx="393" cy="288" rx="17" ry="28" fill="${s[2]}"/><path d="M208 226C208 140 392 140 392 226V292C392 362 346 410 300 410C254 410 208 362 208 292Z" fill="${s[0]}"/><path d="M344 170C380 184 392 204 392 232V292C392 362 346 410 300 410C356 372 372 280 344 170Z" fill="${s[1]}" opacity=".7"/>
-<g fill="#d8553f" opacity=".26"><circle cx="236" cy="330" r="20"/><circle cx="362" cy="330" r="20"/></g>
-${['M266 226Q300 218 334 226','M224 306L214 312M224 296L213 297M376 306L386 312M376 296L387 297','M264 330Q250 346 254 364M336 330Q350 346 346 364'].map(d=>linea(d,s[2],3.5,.75)).join('')}
-<path d="M234 291Q256 270 280 289Q258 303 234 291ZM320 289Q344 270 366 291Q342 303 320 289Z" fill="#fff"/><g fill="#3d4a63"><circle cx="258" cy="288" r="9.500"/><circle cx="342" cy="288" r="9.500"/></g><g fill="#fff"><circle cx="255" cy="285" r="3"/><circle cx="339" cy="285" r="3"/></g>${linea('M234 291Q256 270 280 289M320 289Q344 270 366 291','#17152b',4.5)}
-${linea(m?'M232 256Q256 244 282 254M318 254Q344 244 368 256':'M234 254Q256 242 280 251M320 251Q344 242 366 254',m?'#8d8f9b':'#7d6a62',m?9:5)}${linea('M302 294Q312 322 306 332Q298 339 288 333',s[2],5)}
-${o?`<g fill="#ffffff30" stroke="${o}" stroke-width="6"><rect x="222" y="262" width="68" height="54" rx="24"/><rect x="310" y="262" width="68" height="54" rx="24"/><path d="M290 284Q300 276 310 284M222 280L206 274M378 280L394 274" fill="none"/></g>`:''}
-${m?'<path d="M270 363Q300 390 330 363Q300 371 270 363Z" fill="#fff" stroke="#7d3a2b" stroke-width="5" stroke-linejoin="round"/>':'<path d="M264 357Q283 351 300 355Q317 351 336 357Q300 398 264 357Z" fill="#b83a3a"/><path d="M274 361Q300 367 326 361Q300 380 274 361Z" fill="#fff"/><g fill="#fff" stroke="#c9c2b4" stroke-width="3"><circle cx="205" cy="326" r="9"/><circle cx="395" cy="326" r="9"/></g>'}${b?BARBA[b]:''}${t.f}</g>`};
-/* ---------- Specchio ---------- */
-const lei={k:'piega',c:'#c9ccd6',o:'#a03048'},lui={k:'riga',c:'#d9dbe2',b:'baffi',o:'#17152b'};
-$('specchio').innerHTML=`<defs><linearGradient id="vetro" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d5ecfd"/></linearGradient><clipPath id="sp"><path d="M62 560V286A238 238 0 0 1 538 286V560Z"/></clipPath></defs>
-<path d="M58 576V292A264 264 0 0 1 586 292V576Z" fill="#17152b" opacity=".13"/><path d="M36 576V286A264 264 0 0 1 564 286V576Z" fill="#c8231a"/><g clip-path="url(#sp)"><path d="M40 30H560V576H40Z" fill="url(#vetro)"/><g transform="translate(18 18) scale(.94)">${persona(barbiere?lui:lei)}</g><path d="M62 330L270 50H330L62 410Z" fill="#fff" opacity=".2"/></g>
-<path d="M-1400 566H2000V584H-1400Z" fill="#fff"/><path d="M-1400 584H2000V601H-1400Z" fill="#c4dcec"/>
-<path d="M520 478H584V552Q584 566 570 566H534Q520 566 520 552Z" fill="#ffdd8a"/><path d="M566 478H584V552Q584 566 570 566H554Q572 520 566 478Z" fill="#dba545"/><path d="M514 462H590V480H514Z" fill="#17152b"/><path d="M8 452Q8 440 20 440H56Q68 440 68 452V552Q68 566 54 566H22Q8 566 8 552Z" fill="#1f5fc4"/><path d="M50 440H56Q68 440 68 452V552Q68 566 54 566H40Q56 500 50 440Z" fill="#17479a"/><path d="M26 414H50V440H26Z" fill="#17152b"/><path d="M18 480H58V520H18Z" fill="#fff"/>`;
-/* ---------- Prezzi ---------- */
-const P=[['donna','Donna',[['Taglio',28],['Messa in piega',18],['Taglio e piega',42],['Colore',50],['Permanente',55]]],['uomo','Uomo',[['Taglio',20],['Barba',12],['Taglio e barba',30],['Lavaggio e frizione',10],['Taglio nipotini',15]]]];
-if(barbiere){P.reverse();$('tit').textContent='Barbiere e parrucchiere'}
-$('listino').innerHTML=P.map(([i,n,r])=>`<div id="${i}"><h3>${n}</h3><ul>${r.map(([s,p])=>`<li><span>${s}</span><b>${p} €</b></li>`).join('')}</ul></div>`).join('');
+/* ---------- Profili: le ciocche sono fasce tra due curve, A (vicino al viso) e B (contorno) ---------- */
+const fasce=(A,B,toni)=>{const n=toni.length,P=t=>A.map((a,i)=>[a[0]+(B[i][0]-a[0])*t,a[1]+(B[i][1]-a[1])*t]),f=p=>p.map(v=>v.toFixed(1)).join(' ');
+const C=p=>{let s='';for(let i=1;i<p.length;i+=3)s+=`C${f(p[i])} ${f(p[i+1])} ${f(p[i+2])}`;return s};
+return toni.map((c,i)=>{const a=P(i/n),b=P((i+1)/n);return `<path d="M${f(a[0])}${C(a)}L${f(b.at(-1))}${C([...b].reverse())}Z" fill="${c}" stroke="${c}" stroke-width="1"/>`}).join('')};
+const TONI={argento:['#8f84a6','#b5abc8','#d3ccdf','#a196b8','#c6bdd6','#ece8f2','#fff','#ddd6e8','#b9afcc','#e6e1ee','#cbc2da','#a89dbe','#d2cae0','#9d92b4','#82769b'],
+castano:['#3a1c18','#5a2e22','#7a4230','#4a2419','#6b3828','#935640','#b37355','#874c37','#5f3123','#7d4431','#69392a','#4d271c','#6f3c2b','#46231a','#341813'],
+grigio:['#4b4656','#6d6779','#8c8698','#5b5567','#7d7789','#aaa5b4','#c7c3cf','#938d9e','#686274','#88828f','#716b7c','#565060','#77717f','#4d4857','#3c3746']};
+const DONNA='M306 176C284 204 270 240 267 272C266 288 263 298 258 309C250 331 233 355 223 373C218 383 225 390 239 391C241 397 238 401 232 405C223 410 224 416 233 421C225 426 225 437 235 441C243 446 240 453 236 462C230 482 243 500 266 503C300 507 334 500 360 482C366 526 358 580 334 622L330 700H540L520 620C508 580 508 520 512 470L500 260L400 180Z';
+const UOMO='M306 176C286 200 272 232 268 262C262 272 258 282 260 296C254 326 232 352 218 374C212 386 222 394 238 394C240 400 238 404 234 409C228 414 228 420 236 424C230 430 230 440 240 445C246 452 240 462 238 476C236 500 252 516 280 517C316 517 346 506 372 490C378 530 370 590 340 630L330 700H560L540 610C522 570 520 520 522 470L500 260L400 180Z';
+const HAIR={
+onda:[[[304,182],[318,246],[392,238],[398,306],[404,366],[350,388],[366,446],[378,490],[430,510],[476,494]],[[282,190],[262,54],[566,16],[606,206],[634,330],[566,380],[596,468],[608,528],[566,574],[498,556]]],
+raccolto:[[[304,184],[324,244],[372,262],[406,300],[428,330],[440,372],[452,400],[458,420],[470,430],[486,430]],[[284,190],[272,70],[500,40],[574,190],[598,250],[590,310],[570,350],[556,380],[530,410],[500,430]]],
+uomo:[[[304,182],[318,226],[372,244],[398,282],[412,306],[414,330],[420,352],[432,392],[446,424],[466,446]],[[284,178],[288,74],[500,60],[566,190],[590,250],[584,310],[572,350],[566,392],[562,424],[534,452]]]};
+const nodo=c=>fasce([[486,356],[440,372],[446,452],[500,456],[530,456],[548,432],[540,404]],[[500,336],[600,316],[650,440],[572,486],[520,512],[452,486],[458,430]],c);
+const profilo=(k,tono,veste,pelle=['#edc3a6','#d49c7c'])=>{const m=k==='uomo',c=TONI[tono],F=m?UOMO:DONNA,[A,B]=HAIR[k];
+return `<path d="M${m?70:110} 800C${m?'96 700 210 654 336 612C400 662 480 660 536 606C640 640 706 700 720 800':'130 712 232 660 334 616C384 664 470 664 520 614C606 648 664 708 676 800'}Z" fill="${veste[1]}"/>
+${k==='raccolto'?nodo(c):''}<path d="${F}" fill="${pelle[0]}"/>
+<path d="M${m?'280 517C316 517 346 506 372 490C378 530 370 590 340 630L336 700H546L540 610L524 470L505 380L440 380C430 460 360 512 280 517':'266 503C300 507 334 500 360 482C366 526 358 580 334 622L336 690H524L520 620L512 470L430 380C420 450 350 500 266 503'}Z" fill="${pelle[1]}"/>
+<path d="M${m?70:110} 800C${m?'96 700 210 654 336 612C400 662 480 660 536 606C640 640 706 700 720 800':'130 712 232 660 334 616C384 664 470 664 520 614C606 648 664 708 676 800'}Z" fill="${veste[0]}"/><path d="M${m?'536 606C640 640 706 700 720 800H560C590 720 580 660 536 606':'520 614C606 648 664 708 676 800H540C572 726 562 664 520 614'}Z" fill="${veste[1]}"/>
+${m?`<path d="M336 612C300 626 262 640 232 656L330 800H430L372 690Z" fill="#fff"/><path d="M336 612C400 662 480 660 536 606L548 640C480 700 400 700 340 652Z" fill="#fff"/><path d="M536 606L548 640C500 684 440 694 390 682C460 676 510 646 536 606Z" fill="#cfc4da"/>`:''}
+<ellipse cx="318" cy="396" rx="34" ry="24" fill="#c8503f" opacity="${m?.1:.2}"/>
+<g fill="none" stroke-linecap="round"><path d="M${m?'262 286Q286 268 322 282':'272 286Q296 266 328 281'}" stroke="${m?c[3]:'#6b4a4a'}" stroke-width="${m?11:5}"/>${m?'<path d="M276 316Q292 308 312 320M276 316Q290 326 306 322" stroke="#2b1838" stroke-width="4.500"/><circle cx="289" cy="317" r="5" fill="#2b1838"/>':'<path d="M274 317Q292 334 318 321" stroke="#2b1838" stroke-width="5"/><path d="M280 323L272 332M291 327L287 338M303 327L304 337" stroke="#2b1838" stroke-width="3.500"/>'}<path d="M238 382Q247 372 253 383M326 322Q334 320 340 324M270 402Q280 414 276 428" stroke="${pelle[1]}" stroke-width="4"/></g>
+${m?`<path d="M236 413Q250 420 262 416" stroke="#7d3a2b" stroke-width="4" fill="none"/>`:'<path d="M239 395C230 400 222 407 223 414C234 419 250 418 268 412C258 405 248 398 239 395Z" fill="#b01c33"/><path d="M225 419C221 431 228 441 238 441C251 438 260 426 268 412C250 420 236 421 225 419Z" fill="#c93a4c"/>'}
+${m?fasce([[398,320],[392,372],[360,398],[322,404],[300,408],[282,430],[268,438],[256,444],[244,444],[236,440]],[[430,346],[438,440],[404,520],[330,548],[290,562],[240,556],[226,520],[222,500],[226,470],[234,452]],c.slice(0,10))+fasce([[238,392],[262,388],[292,398],[316,430]],[[226,410],[244,424],[280,420],[316,430]],[c[5],c[2],c[4]]):''}
+${m?`<ellipse cx="420" cy="336" rx="22" ry="34" fill="${pelle[0]}"/><path d="M414 318Q434 322 424 350" fill="none" stroke="${pelle[1]}" stroke-width="5" stroke-linecap="round"/>`:''}
+${fasce(A,B,c)}${k==='raccolto'?`<ellipse cx="426" cy="356" rx="18" ry="30" fill="${pelle[0]}"/><circle cx="422" cy="396" r="12" fill="#fff"/><circle cx="426" cy="400" r="8" fill="#d8cbe9"/>`:k==='onda'?'<circle cx="378" cy="478" r="13" fill="#fff"/><circle cx="382" cy="482" r="8" fill="#d8cbe9"/>':''}`};
+$('ritratto').innerHTML=`<circle cx="400" cy="400" r="312" fill="#8a6ba8"/><path d="M400 88A312 312 0 0 1 400 712A420 420 0 0 0 400 88Z" fill="#6f528d"/><circle cx="400" cy="400" r="334" fill="none" stroke="#d8cbe9" stroke-width="2"/><clipPath id="taglia"><path d="M-100 -100H900V760H-100Z"/></clipPath><g clip-path="url(#taglia)">${barbiere?profilo('uomo','grigio',['#fff','#cfc4da']):profilo('onda','argento',['#b01c33','#7e0f22'])}</g>`;
+$('ritratto').setAttribute('aria-label',barbiere?'Ritratto di profilo di un uomo con capelli e barba grigi':'Ritratto di profilo di una signora con i capelli argento mossi');
+/* ---------- Servizi ---------- */
+const P=[['Donna',[['Taglio','Con consiglio e lavaggio',28],['Messa in piega','A spazzola o con i bigodini',18],['Taglio e piega','Il servizio completo',42],['Colore','Toni naturali, copre i bianchi',50],['Riflesso argento','Per capelli bianchi luminosi',25],['Permanente','Volume morbido e leggero',55]]],
+['Uomo',[['Taglio','A forbice, con rifinitura',20],['Barba','Con panno caldo',12],['Taglio e barba','Il servizio completo',30],['Lavaggio e frizione','Un momento di riposo',10],['Cura dei baffi','Forma e rifinitura',8],['Taglio ragazzo','Fino a 14 anni',15]]]];
+if(barbiere){P.reverse();$('sub').textContent="Taglio, barba e rifinitura su appuntamento, in un salone tranquillo dove c'è tempo per Lei."}
+$('listino').innerHTML=P.map(([n,r])=>`<div><h3>${n}</h3><ul>${r.map(([s,d,p])=>`<li><b>${s}</b><div class="p">${p} €</div><span>${d}</span></li>`).join('')}</ul></div>`).join('');
 /* ---------- Lavori ---------- */
-const scura=['#a56f4c','#875636','#653d24'],oliva=['#dba880','#bd8760','#966443'];
-const F=[[{k:'permanente',c:'#d8d3cf',v:'#c8231a',s:oliva},'#ffdd8a','Permanente corta'],[{k:'lati',c:'#d5d7de',b:'piena',v:'#17152b',o:'#17152b'},'#8fcdf8','Taglio e barba'],[{k:'caschetto',c:'#8a4b2e',v:'#1f5fc4'},'#ffdd8a','Colore e piega'],[{k:'riga',c:'#9b9da8',b:'baffi',v:'#c8231a',s:scura},'#8fcdf8','Taglio e baffi']];
-if(barbiere)F.sort((a,b)=>(b[0].b?1:0)-(a[0].b?1:0));
-$('foto').innerHTML=F.map(([o,b,d])=>`<figure style="--b:${b}"><svg viewBox="50 30 500 580" role="img" aria-label="${d}">${persona(o)}</svg><figcaption>${d}</figcaption></figure>`).join('');
+const F=[['raccolto','argento',['#2b1838','#1b0d25'],'#d8cbe9','Raccolto'],['onda','castano',['#fff','#cfc4da'],'#b01c33','Colore e piega',['#f0c9ae','#d8a384']],['uomo','grigio',['#2b1838','#1b0d25'],'#8a6ba8','Taglio e barba',['#c98f68','#a56d49']]];
+if(barbiere)F.unshift(F.pop());
+$('foto').innerHTML=F.map(([k,t,v,b,d,s])=>`<figure><div class="q" style="--b:${b}"><svg viewBox="100 40 600 700" role="img" aria-label="${d}">${profilo(k,t,v,s)}</svg></div><figcaption>${d}</figcaption></figure>`).join('');
 /* ---------- Oggi aperto o chiuso ---------- */
 const ORE={2:[9,19],3:[9,19],4:[9,19],5:[9,20],6:[8.5,18]},FESTE=['1-1','6-1','25-4','1-5','2-6','15-8','1-11','8-12','25-12','26-12'];
 const ora=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Rome'})),h=ora.getHours()+ora.getMinutes()/60,hm=x=>`${Math.floor(x)}:${x%1?'30':'00'}`;
 const orario=d=>FESTE.includes(`${d.getDate()}-${d.getMonth()+1}`)?null:ORE[d.getDay()];let i=0,d=ora,a=orario(d);
 while(!a||(i===0&&h>=a[1])){i++;d=new Date(ora.getFullYear(),ora.getMonth(),ora.getDate()+i);a=orario(d)}
-const quando=i===0?'oggi':i===1?'domani':d.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}),si=i===0&&h>=a[0];
-$('stato').textContent=si?`Adesso siamo aperti, fino alle ${hm(a[1])}.`:`Adesso siamo chiusi. Apriamo ${quando} alle ${hm(a[0])}.`;$('tag').textContent=si?'Aperto':'Chiuso';
-$('tenda').innerHTML=[...Array(10)].map((_,i)=>{const a=62+i*47.6,b=40+i*52;return `<path d="M${a} 138H${a+47.6}L${b+52} 186V200A26 18 0 0 1 ${b} 200V186Z" fill="${i%2?'#fff':'#c8231a'}"/>`}).join('');
+const quando=i===0?'oggi':i===1?'domani':d.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'});
+$('stato').textContent=i===0&&h>=a[0]?`Adesso siamo aperti, fino alle ${hm(a[1])}.`:`Adesso siamo chiusi. Apriamo ${quando} alle ${hm(a[0])}.`;
 /* ---------- Pulsanti ---------- */
-for(const x of document.querySelectorAll('.wa'))x.href='https://wa.me/?text='+encodeURIComponent('Buongiorno Ricciolo, vorrei prenotare un appuntamento. Quando avete posto?');
+for(const x of document.querySelectorAll('.wa'))x.href='https://wa.me/?text='+encodeURIComponent('Buongiorno, vorrei prenotare un appuntamento. Quando avete posto?');
 let timer;for(const x of document.querySelectorAll('.chiama'))x.addEventListener('click',()=>{$('avviso').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('avviso').hidden=true,5000)});
 $('piu').addEventListener('click',()=>{const g=document.documentElement.classList.toggle('grande');$('piu').setAttribute('aria-pressed',g);$('piu').textContent=g?'Testo normale':'Testo più grande'});
 }
